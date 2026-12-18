@@ -1,0 +1,640 @@
+[
+ {
+  "family": "F7",
+  "form": "past",
+  "template": "Is the scrubbing sound in sync with \"rinse kettle\"?",
+  "options": [
+   "in sync",
+   "the sound comes too early",
+   "the sound comes too late"
+  ],
+  "paraphrase": "Is the timing of the scrubbing sound aligned with \"rinse kettle\"?",
+  "gid": "f7_test_00012",
+  "idx": 1
+ },
+ {
+  "family": "F4",
+  "form": "past",
+  "template": "Is the source of the rustling visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Can you identify the origin of the rustling in the video?",
+  "gid": "f4_test_00216",
+  "idx": 2
+ },
+ {
+  "family": "F3",
+  "form": "past",
+  "template": "When did the click occur relative to \"pick up plate\"?",
+  "options": [
+   "after it ended",
+   "while it was under way",
+   "before it started"
+  ],
+  "paraphrase": "When exactly did the click occur compared to \"pick up plate\"?",
+  "gid": "f3_test_00156",
+  "idx": 3
+ },
+ {
+  "family": "nF1",
+  "form": "present",
+  "template": "Which visible action produces the beep?",
+  "options": [
+   "turn off kettle",
+   "start microwave",
+   "turn on gas",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action causes the beep?",
+  "gid": "nf1_test_00045",
+  "idx": 4
+ },
+ {
+  "family": "F2",
+  "form": "past",
+  "template": "Which sound came from the action \"pour sugar in cup\"?",
+  "options": [
+   "the stirring sound",
+   "the pouring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "Identify the sound produced by the action \"pour sugar in cup\".",
+  "gid": "f2_test_00000",
+  "idx": 5
+ },
+ {
+  "family": "F2",
+  "form": "present",
+  "template": "Which sound comes from the action \"pour water into mug\"?",
+  "options": [
+   "the stirring sound",
+   "the pouring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "Identify the sound that comes from the action \"pour water into mug\".",
+  "gid": "f2_test_00184",
+  "idx": 6
+ },
+ {
+  "family": "F4",
+  "form": "past",
+  "template": "Is the source of the metal clatter visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Can you identify the origin of the metal clatter in the video?",
+  "gid": "f4_test_00129",
+  "idx": 7
+ },
+ {
+  "family": "F3",
+  "form": "past",
+  "template": "When did the click occur relative to \"put bacon in salad\"?",
+  "options": [
+   "while it was under way",
+   "before it started",
+   "after it ended"
+  ],
+  "paraphrase": "Relative to \"put bacon in salad\", when did the click take place?",
+  "gid": "f3_test_00218",
+  "idx": 8
+ },
+ {
+  "family": "F3",
+  "form": "past",
+  "template": "When did the click occur relative to \"put salt on salad\"?",
+  "options": [
+   "after it ended",
+   "before it started",
+   "while it was under way"
+  ],
+  "paraphrase": "When exactly did the click take place in relation to \"put salt on salad\"?",
+  "gid": "f3_test_00320",
+  "idx": 9
+ },
+ {
+  "family": "F7",
+  "form": "present",
+  "template": "Is the metal clatter in sync with \"put away scissors\"?",
+  "options": [
+   "the sound comes too late",
+   "the sound comes too early",
+   "in sync"
+  ],
+  "paraphrase": "Is the metal clatter synchronized with \"put away scissors\"?",
+  "gid": "f7_test_00113",
+  "idx": 10
+ },
+ {
+  "family": "F6",
+  "form": "past",
+  "template": "How many times did the click occur while the person was doing \"stir salad\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "How many clicks happened while the person was engaged in \"stir salad\"?",
+  "gid": "f6_test_00122",
+  "idx": 11
+ },
+ {
+  "family": "nF1",
+  "form": "present",
+  "template": "Which visible action produces the running water?",
+  "options": [
+   "turn kettle on",
+   "turn tap on",
+   "turn on gas",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action causes the running water?",
+  "gid": "nf1_test_00046",
+  "idx": 12
+ },
+ {
+  "family": "F1",
+  "form": "past",
+  "template": "Which visible action produced the opening or closing sound?",
+  "options": [
+   "close cupboard",
+   "open drawer",
+   "take plate",
+   "none of the visible actions"
+  ],
+  "paraphrase": "What visible action caused the opening or closing sound?",
+  "gid": "f1_test_00030",
+  "idx": 13
+ },
+ {
+  "family": "nF3",
+  "form": "present",
+  "template": "When does the opening or closing sound occur relative to \"pick up plate\"?",
+  "options": [
+   "before it starts",
+   "after it ends",
+   "while it is under way"
+  ],
+  "paraphrase": "Relative to \"pick up plate\", when does the opening or closing sound take place?",
+  "gid": "nf3_test_00093",
+  "idx": 14
+ },
+ {
+  "family": "F8",
+  "form": "past",
+  "template": "When the opening or closing sound is heard, what is the person doing?",
+  "options": [
+   "put pan on stove",
+   "put pasta",
+   "pick up pasta",
+   "pick up plate"
+  ],
+  "paraphrase": "What is the person doing when the opening or closing sound occurs?",
+  "gid": "f8_test_00401",
+  "idx": 15
+ },
+ {
+  "family": "F8",
+  "form": "present",
+  "template": "When the click sounds, what is the person doing?",
+  "options": [
+   "wash chopping board",
+   "close fridge",
+   "wash knife",
+   "put lid onto box"
+  ],
+  "paraphrase": "What is the person doing when the click sound occurs?",
+  "gid": "f8_test_00397",
+  "idx": 16
+ },
+ {
+  "family": "F4",
+  "form": "past",
+  "template": "Is the source of the metal or ceramic clatter visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Does the video display the source of the metal or ceramic clatter?",
+  "gid": "f4_test_00078",
+  "idx": 17
+ },
+ {
+  "family": "nF1",
+  "form": "present",
+  "template": "Which visible action produces the pouring sound?",
+  "options": [
+   "pour spice into hand",
+   "pour spice into pan",
+   "pour chopped tomatoes into pan",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action makes the pouring sound?",
+  "gid": "nf1_test_00008",
+  "idx": 18
+ },
+ {
+  "family": "F3",
+  "form": "present",
+  "template": "When does the opening or closing sound occur relative to \"stir mug\"?",
+  "options": [
+   "after it ends",
+   "before it starts",
+   "while it is under way"
+  ],
+  "paraphrase": "When does the opening or closing sound take place relative to \"stir mug\"?",
+  "gid": "f3_test_00020",
+  "idx": 19
+ },
+ {
+  "family": "F1",
+  "form": "present",
+  "template": "Which visible action produces the opening or closing sound?",
+  "options": [
+   "close cupboard",
+   "screw cap onto bottle",
+   "slice pak choi leaves",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action causes the opening or closing sound?",
+  "gid": "f1_test_00104",
+  "idx": 20
+ },
+ {
+  "family": "nF3",
+  "form": "past",
+  "template": "When did the opening or closing sound occur relative to \"inspect grinder\"?",
+  "options": [
+   "after it ended",
+   "while it was under way",
+   "before it started"
+  ],
+  "paraphrase": "Relative to \"inspect grinder\", when did the opening or closing sound take place?",
+  "gid": "nf3_test_00108",
+  "idx": 21
+ },
+ {
+  "family": "F4",
+  "form": "present",
+  "template": "Is the source of the sliding sound visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Can you see where the sliding sound originates in the video?",
+  "gid": "f4_test_00378",
+  "idx": 22
+ },
+ {
+  "family": "F2",
+  "form": "present",
+  "template": "Which sound comes from the action \"pour rice into pan\"?",
+  "options": [
+   "the stirring sound",
+   "the pouring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "Which sound comes from performing \"pour rice into pan\"?",
+  "gid": "f2_test_00038",
+  "idx": 23
+ },
+ {
+  "family": "F2",
+  "form": "present",
+  "template": "Which sound comes from the action \"pour pot into colander\"?",
+  "options": [
+   "the stirring sound",
+   "the pouring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "Which sound is produced by the action \"pour pot into colander\"?",
+  "gid": "f2_test_00079",
+  "idx": 24
+ },
+ {
+  "family": "F6",
+  "form": "present",
+  "template": "How many times does the click occur while the person is doing \"wash fork\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "During the time the person is doing \"wash fork\", how many clicks happen?",
+  "gid": "f6_test_00099",
+  "idx": 25
+ },
+ {
+  "family": "F7",
+  "form": "past",
+  "template": "Is the metal or ceramic clatter in sync with \"place bowl\"?",
+  "options": [
+   "the sound comes too early",
+   "in sync",
+   "the sound comes too late"
+  ],
+  "paraphrase": "Does the metal or ceramic clatter occur synchronized with \"place bowl\"?",
+  "gid": "f7_test_00032",
+  "idx": 26
+ },
+ {
+  "family": "F1",
+  "form": "present",
+  "template": "Which visible action produces the sliding sound?",
+  "options": [
+   "move pizza base",
+   "move tap",
+   "move onion",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action makes the sliding sound?",
+  "gid": "f1_test_00110",
+  "idx": 27
+ },
+ {
+  "family": "F6",
+  "form": "past",
+  "template": "How many times did the beep occur while the person was doing \"compress meat in pan\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "While the person was performing \"compress meat in pan\", how many beeps occurred?",
+  "gid": "f6_test_00194",
+  "idx": 28
+ },
+ {
+  "family": "F2",
+  "form": "past",
+  "template": "Which sound came from the action \"pour water into kettle\"?",
+  "options": [
+   "the pouring sound",
+   "the stirring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "What sound came from the action \"pour water into kettle\"?",
+  "gid": "f2_test_00193",
+  "idx": 29
+ },
+ {
+  "family": "nF3",
+  "form": "present",
+  "template": "When does the click occur relative to \"spoon chilli into tupperware\"?",
+  "options": [
+   "after it ends",
+   "while it is under way",
+   "before it starts"
+  ],
+  "paraphrase": "When is the click heard with respect to \"spoon chilli into tupperware\"?",
+  "gid": "nf3_test_00025",
+  "idx": 30
+ },
+ {
+  "family": "F4",
+  "form": "past",
+  "template": "Is the source of the scrubbing sound visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Can you see the source of the scrubbing sound in the video?",
+  "gid": "f4_test_00255",
+  "idx": 31
+ },
+ {
+  "family": "nF1",
+  "form": "past",
+  "template": "Which visible action produced the pouring sound?",
+  "options": [
+   "pour raisins into pan",
+   "pour milk into bowl",
+   "pour raisins into bowl",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action made the pouring sound?",
+  "gid": "nf1_test_00011",
+  "idx": 32
+ },
+ {
+  "family": "F1",
+  "form": "past",
+  "template": "Which visible action produced the metal or ceramic clatter?",
+  "options": [
+   "put down kettle",
+   "put colander down",
+   "put sieve in drying rack",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which action visible in the video produced the metal or ceramic clatter?",
+  "gid": "f1_test_00022",
+  "idx": 33
+ },
+ {
+  "family": "F8",
+  "form": "past",
+  "template": "When the beep sounds, what is the person doing?",
+  "options": [
+   "clean mug",
+   "wash spoon",
+   "wash scissors",
+   "put scissors in drawer"
+  ],
+  "paraphrase": "What is the person doing at the time the beep sounds?",
+  "gid": "f8_test_00161",
+  "idx": 34
+ },
+ {
+  "family": "F1",
+  "form": "past",
+  "template": "Which visible action produced the scrubbing sound?",
+  "options": [
+   "continue rinsing scissors",
+   "wipe surface",
+   "rinse knife and spoon",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action caused the scrubbing sound?",
+  "gid": "f1_test_00092",
+  "idx": 35
+ },
+ {
+  "family": "F6",
+  "form": "present",
+  "template": "How many times does the click occur while the person is doing \"continue rinsing jug\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "During the action \"continue rinsing jug\", how often does the click occur?",
+  "gid": "f6_test_00228",
+  "idx": 36
+ },
+ {
+  "family": "F6",
+  "form": "present",
+  "template": "How many times does the beep occur while the person is doing \"scrub knife\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "While the person is doing \"scrub knife\", how many times does the beep occur?",
+  "gid": "f6_test_00235",
+  "idx": 37
+ },
+ {
+  "family": "F2",
+  "form": "past",
+  "template": "Which sound came from the action \"pour water into mug\"?",
+  "options": [
+   "the stirring sound",
+   "the pouring sound",
+   "none of these sounds"
+  ],
+  "paraphrase": "What sound was produced by the action \"pour water into mug\"?",
+  "gid": "f2_test_00184",
+  "idx": 38
+ },
+ {
+  "family": "F3",
+  "form": "past",
+  "template": "When did the beep occur relative to \"clean table\"?",
+  "options": [
+   "while it was under way",
+   "before it started",
+   "after it ended"
+  ],
+  "paraphrase": "Relative to \"clean table\", when did the beep happen?",
+  "gid": "f3_test_00234",
+  "idx": 39
+ },
+ {
+  "family": "F4",
+  "form": "past",
+  "template": "Is the source of the click visible in the video?",
+  "options": [
+   "yes",
+   "no"
+  ],
+  "paraphrase": "Can you see the source of the click in the video?",
+  "gid": "f4_test_00084",
+  "idx": 40
+ },
+ {
+  "family": "nF3",
+  "form": "past",
+  "template": "When did the running water occur relative to \"pour soup into bowl\"?",
+  "options": [
+   "after it ended",
+   "while it was under way",
+   "before it started"
+  ],
+  "paraphrase": "When did the running water happen relative to \"pour soup into bowl\"?",
+  "gid": "nf3_test_00008",
+  "idx": 41
+ },
+ {
+  "family": "F7",
+  "form": "present",
+  "template": "Is the metal or ceramic clatter in sync with \"place plate on table\"?",
+  "options": [
+   "in sync",
+   "the sound comes too late",
+   "the sound comes too early"
+  ],
+  "paraphrase": "Does the metal or ceramic clatter happen in sync with \"place plate on table\"?",
+  "gid": "f7_test_00011",
+  "idx": 42
+ },
+ {
+  "family": "F7",
+  "form": "past",
+  "template": "Is the metal or ceramic clatter in sync with \"put down fork\"?",
+  "options": [
+   "in sync",
+   "the sound comes too early",
+   "the sound comes too late"
+  ],
+  "paraphrase": "Does the metal or ceramic clatter happen in sync with \"put down fork\"?",
+  "gid": "f7_test_00205",
+  "idx": 43
+ },
+ {
+  "family": "F6",
+  "form": "past",
+  "template": "How many times did the click occur while the person was doing \"close toast bread\"?",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "3"
+  ],
+  "paraphrase": "While the person was performing \"close toast bread\", how many clicks occurred?",
+  "gid": "f6_test_00115",
+  "idx": 44
+ },
+ {
+  "family": "F1",
+  "form": "present",
+  "template": "Which visible action produces the scrubbing sound?",
+  "options": [
+   "dry cucumber with towel",
+   "wash the lid of the tupperware",
+   "dry hands with towel",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Identify the visible action that produces the scrubbing sound.",
+  "gid": "f1_test_00048",
+  "idx": 45
+ },
+ {
+  "family": "F3",
+  "form": "past",
+  "template": "When did the beep occur relative to \"fill jug\"?",
+  "options": [
+   "while it was under way",
+   "before it started",
+   "after it ended"
+  ],
+  "paraphrase": "When exactly did the beep occur compared to \"fill jug\"?",
+  "gid": "f3_test_00412",
+  "idx": 46
+ },
+ {
+  "family": "nF1",
+  "form": "past",
+  "template": "Which visible action produced the beep?",
+  "options": [
+   "turn off kettle",
+   "start microwave",
+   "turn on gas",
+   "none of the visible actions"
+  ],
+  "paraphrase": "Which visible action caused the beep?",
+  "gid": "nf1_test_00045",
+  "idx": 47
+ },
+ {
+  "family": "nF3",
+  "form": "past",
+  "template": "When did the beep occur relative to \"stir pan\"?",
+  "options": [
+   "after it ended",
+   "while it was under way",
+   "before it started"
+  ],
+  "paraphrase": "Relative to \"stir pan\", when did the beep happen?",
+  "gid": "nf3_test_00014",
+  "idx": 48
+ }
+]

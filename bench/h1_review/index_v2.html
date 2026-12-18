@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<title>H1/H2 natural 题核对 v2</title>
+<style>
+:root{--ink:#1E2328;--graphite:#5A616C;--fog:#C8CDD5;--mist:#EEF1F4;--accent:#8E1B3B;--audio:#009E73}
+*{box-sizing:border-box}
+body{margin:0;font:14px/1.5 -apple-system,"PingFang SC","Helvetica Neue",sans-serif;color:var(--ink);background:#fff}
+h1{font:600 20px/1.2 "Source Serif 4","Songti SC",Georgia,serif;margin:0}
+h2{font:600 15px/1.3 "Source Serif 4","Songti SC",Georgia,serif;margin:20px 0 6px}
+a{color:var(--accent)}
+a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.wrap{display:grid;grid-template-columns:220px 1fr;min-height:100vh}
+nav{border-right:1px solid var(--fog);overflow-y:auto;max-height:100vh;position:sticky;top:0}
+nav .top{padding:18px 16px 12px;border-bottom:1px solid var(--fog)}
+nav .count{color:var(--graphite);margin-top:6px;font-variant-numeric:tabular-nums}
+nav .link{margin-top:6px;display:block}
+nav .batch{padding:12px 16px 4px;font:600 13px/1.3 "Source Serif 4","Songti SC",Georgia,serif;border-bottom:1px solid var(--fog);display:flex;justify-content:space-between}
+nav .batch span{font:12px -apple-system,"PingFang SC",sans-serif;color:var(--graphite);font-variant-numeric:tabular-nums}
+nav button{display:grid;grid-template-columns:30px 1fr 34px;gap:6px;width:100%;text-align:left;border:0;border-bottom:1px solid var(--mist);background:#fff;padding:6px 16px;font:inherit;color:var(--ink);cursor:pointer}
+nav button:hover{background:var(--mist)}
+nav button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+nav button.cur{background:var(--mist);box-shadow:inset 3px 0 0 var(--accent)}
+nav .n{color:var(--graphite);font-variant-numeric:tabular-nums}
+nav .cls{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .st{color:var(--accent);font-weight:600;text-align:right}
+main{padding:20px 24px 40px;max-width:1000px}
+.head{display:flex;align-items:baseline;gap:14px;border-bottom:1px solid var(--fog);padding-bottom:10px}
+.head .meta{color:var(--graphite);font-variant-numeric:tabular-nums}
+.plain{font:500 19px/1.5 "Source Serif 4","Songti SC",Georgia,serif;margin:16px 0 4px;width:640px}
+.plain b{font-weight:600;color:var(--accent)}
+.hint{color:var(--graphite);width:640px;margin:0 0 10px}
+.q{font-size:13px;color:var(--graphite);margin:10px 0 2px;max-width:640px}
+ol.opts{list-style:none;margin:0;padding:0;max-width:640px}
+ol.opts li{padding:1px 0;color:var(--graphite);font-size:13px}
+ol.opts li b{display:inline-block;width:22px;font-weight:600}
+ol.opts li.ans{color:var(--ink);font-weight:600}
+ol.opts li.ans i{font-style:normal;font-weight:400;color:var(--accent);margin-left:8px;font-size:12px}
+video{width:640px;height:360px;background:#000;display:block;margin-top:14px}
+.missing{width:640px;height:360px;margin-top:14px;display:flex;align-items:center;justify-content:center;background:var(--mist);color:var(--graphite)}
+.tl{position:relative;width:640px;margin-top:8px;user-select:none;overflow:hidden}
+.tl canvas{display:block;width:640px;height:44px}
+.tl .snd{position:absolute;top:0;height:44px;background:rgba(0,158,115,.16);border-left:1px solid var(--audio)}
+.tl .sndlab{position:absolute;top:-1px;font-size:11px;color:var(--audio);white-space:nowrap;padding-left:4px}
+.tl .lane{position:absolute;left:0;right:0;height:24px}
+.tl .bar{position:absolute;top:16px;height:4px;cursor:pointer}
+.tl .lab{position:absolute;top:0;font-size:11px;line-height:14px;white-space:nowrap;pointer-events:none}
+.tl .r-answer .bar,.tl .r-anchor .bar{background:var(--ink)}
+.tl .r-answer .lab,.tl .r-anchor .lab{color:var(--ink);font-weight:600}
+.tl .r-option .bar{background:var(--graphite)}
+.tl .r-option .lab{color:var(--graphite)}
+.tl .r-other .bar{background:var(--fog)}
+.tl .r-other .lab{color:#8A919B}
+.tl .tau{position:absolute;top:0;width:0;border-left:1px dashed var(--accent)}
+.tl .taulab{position:absolute;font-size:11px;color:var(--accent);padding-left:3px;white-space:nowrap}
+.tl .axis{position:absolute;left:0;right:0;border-top:1px solid var(--ink)}
+.tl .tick{position:absolute;font-size:11px;color:var(--graphite);transform:translateX(-50%);font-variant-numeric:tabular-nums}
+.tl .ph{position:absolute;top:0;width:1px;background:var(--accent)}
+.tl .hit{position:absolute;left:0;right:0;top:0;height:44px;cursor:pointer}
+.row{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.row button{border:1px solid var(--ink);background:#fff;color:var(--ink);padding:6px 13px;font:inherit;cursor:pointer}
+.row button:hover{background:var(--mist)}
+.row button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.row button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+.row button.def{border:1px dashed var(--accent);color:var(--accent)}
+.row.play button{border-color:var(--fog);color:var(--graphite)}
+.row.play button:hover{border-color:var(--ink);color:var(--ink)}
+kbd{font:11px ui-monospace,Menlo,monospace;color:inherit;opacity:.7;margin-right:6px}
+p.rule{color:var(--graphite);width:640px;margin:6px 0 0}
+textarea{width:640px;height:54px;margin-top:16px;border:1px solid var(--fog);padding:6px;font:inherit;resize:vertical}
+textarea:focus{outline:2px solid var(--accent);outline-offset:0;border-color:transparent}
+.saved{color:var(--graphite);margin-top:6px;height:20px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav>
+  <div class="top"><h1>H1/H2 natural 题</h1><div class="count" id="count"></div><a class="link" href="h5.html">H5 改写核对</a></div>
+  <div id="list"></div>
+</nav>
+<main>
+  <div class="head"><h1 id="title"></h1><span class="meta" id="meta"></span></div>
+  <div class="plain" id="plain"></div>
+  <div class="hint" id="hint"></div>
+  <div id="media"></div>
+  <div class="tl" id="tl"></div>
+  <div class="row play">
+    <button id="p0"><kbd>r</kbd>从头播放</button>
+    <button id="p1"><kbd>s</kbd>重播</button>
+    <button id="p2"><kbd>t</kbd>τ_ev 前 2 秒</button>
+  </div>
+  <div class="q" id="q"></div>
+  <ol class="opts" id="opts"></ol>
+  <h2>H1 自动答案对不对</h2>
+  <div class="row" id="h1"></div>
+  <h2>H2 证据时刻 τ_ev</h2>
+  <p class="rule" id="rule2"></p>
+  <div class="row" id="h2"></div>
+  <textarea id="note" placeholder="备注"></textarea>
+  <div class="saved" id="saved"></div>
+</main>
+</div>
+<script>
+const H1=[["ok","正确","1"],["wrong","答案错","2"],["ambiguous","题目有歧义","3"],["no_sound","听不到该声音","4"]];
+const H2=[["ok","准（误差 ≤ 1 s）","q"],["early","偏早超过 1 s","w"],["late","偏晚超过 1 s","e"]];
+const MARK1={ok:"对",wrong:"错",ambiguous:"歧",no_sound:"无"},MARK2={ok:"准",early:"早",late:"晚",default:""};
+const ZH={"open / close":"开关声",water:"流水声",pour:"倾倒声",click:"咔哒声",beep:"哔声"};
+const W=640;
+let items=[],cur=0,raf=null,audioCtx=null;
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const done=j=>j&&j.h1&&j.h2;
+async function load(){
+  items=await (await fetch("/api/items")).json();
+  const k=items.findIndex(i=>!done(i.judgement));show(k<0?0:k);
+}
+function renderList(){
+  let h="";const nb=Math.max(...items.map(i=>i.batch));
+  for(let b=1;b<=nb;b++){
+    const bi=items.filter(i=>i.batch===b);
+    h+=`<div class="batch">第 ${b} 批<span>${bi.filter(i=>done(i.judgement)).length} / ${bi.length}</span></div>`;
+    for(const it of bi){const k=items.indexOf(it),j=it.judgement||{};
+      h+=`<button data-k="${k}" class="${k===cur?"cur":""}"><span class="n">${it.idx}</span><span class="cls">${it.family} ${esc(it.sound.cls)}</span><span class="st">${(MARK1[j.h1]||"")+(MARK2[j.h2]||"")}</span></button>`}
+  }
+  $("list").innerHTML=h;
+  $("list").querySelectorAll("button").forEach(b=>b.onclick=()=>show(+b.dataset.k));
+  $("count").textContent=`已判 ${items.filter(i=>done(i.judgement)).length} / ${items.length}`;
+  const c=$("list").querySelector("button.cur");if(c)c.scrollIntoView({block:"nearest"});
+}
+function lanes(acts,X,ctx){
+  const ends=[];
+  return acts.map(a=>{
+    const x0=Math.max(0,X(a.s)),lab=(a.s<0?"← ":"")+a.narration+(a.e>items[cur].seg_len?" →":"");
+    ctx.font=(a.role==="answer"||a.role==="anchor"?"600 ":"")+"11px -apple-system,PingFang SC,sans-serif";
+    const tw=ctx.measureText(lab).width,lx=Math.max(0,Math.min(x0,W-tw-2));
+    const x1=Math.max(Math.min(W,X(a.e)),lx+tw+10),xs=Math.min(x0,lx);
+    let l=ends.findIndex(e=>e<=xs);if(l<0){l=ends.length;ends.push(0)}ends[l]=x1;
+    return Object.assign({},a,{lane:l,x0,lx,lab})
+  });
+}
+function startAt(it){
+  const a=it.actions.find(a=>a.role==="answer"||a.role==="anchor");
+  return Math.max(0,(it.family==="F3"&&a?Math.min(it.sound.s,a.s):it.sound.s)-2);
+}
+function plain(it){
+  const L=it.seg_len,t=x=>x<0?"片段开始前":x>L?"片段结束后":x.toFixed(1)+" s";
+  const a=it.actions.find(a=>a.role==="answer"||a.role==="anchor")||{narration:it.label,s:0,e:0};
+  const snd=`${esc(ZH[it.sound.cls]||it.sound.cls)}（${it.sound.s.toFixed(1)} s 响起）`,act=`“${esc(a.narration)}”（${t(a.s)} 至 ${t(a.e)}）`;
+  if(it.family==="F1"){
+    const ans=it.options["ABCD".indexOf(it.answer)],oth=it.options.filter(o=>o!==ans&&!o.startsWith("none")).map(o=>`“${esc(o)}”`).join("或");
+    return [`${snd}是不是${act}<b>发出的</b>？`,`若${oth}也可能发出这个声音，或画面看不出是谁发出的，选“有歧义”。`];
+  }
+  const rel={"before it started":["在","<b>开始之前</b>","（应早 2 至 6 秒）"],"while it was under way":["在","<b>进行期间</b>",""],"after it ended":["在","<b>结束之后</b>","（应晚 2 至 6 秒）"]}[it.label]||["","",""];
+  return [`${snd}是不是${rel[0]}${act}${rel[1]}${rel[2]}？`,"若先后看不清，或片段里这个动作不止一次，选“有歧义”。"];
+}
+function show(k){
+  cur=k;const it=items[k],L=it.seg_len,X=t=>t/L*W;
+  const pl=plain(it);$("plain").innerHTML=pl[0];$("hint").textContent=pl[1];
+  if(raf)cancelAnimationFrame(raf);
+  $("title").textContent=`${it.idx}. ${it.family} · ${it.sound.cls}`;
+  $("meta").textContent=`${it.video_id} · 声音在视频 ${it.video_time} · 第 ${it.batch} 批`;
+  $("q").textContent=it.question;
+  $("opts").innerHTML=it.options.map((o,i)=>{const L="ABCD"[i],a=L===it.answer;return `<li class="${a?"ans":""}"><b>${L}.</b>${esc(o)}${a?"<i>自动答案</i>":""}</li>`}).join("");
+  $("media").innerHTML=it.clip_ready?`<video id="v" src="${it.clip}" controls preload="auto"></video>`:`<div class="missing">片段缺失</div>`;
+  const ctx=document.createElement("canvas").getContext("2d");
+  const acts=lanes(it.actions,X,ctx),nl=Math.max(1,...acts.map(a=>a.lane+1));
+  const top=50,axisY=top+nl*24+2,H=axisY+18;
+  let h=`<canvas id="wf" width="${W*2}" height="88"></canvas>`;
+  h+=`<span class="snd" style="left:${X(it.sound.s)}px;width:${Math.max(2,X(it.sound.e)-X(it.sound.s))}px"></span>`;
+  h+=`<span class="sndlab" style="left:${X(it.sound.e)}px">${esc(it.sound.cls)}</span>`;
+  for(let l=0;l<nl;l++){
+    h+=`<div class="lane" style="top:${top+l*24}px">`;
+    for(const a of acts.filter(a=>a.lane===l)){const w=Math.max(3,Math.min(W,X(a.e))-a.x0);
+      h+=`<span class="r-${a.role}"><span class="bar" data-s="${Math.max(0,a.s)}" title="${esc(a.narration)}  ${a.s.toFixed(1)} 至 ${a.e.toFixed(1)} s" style="left:${a.x0}px;width:${w}px"></span><span class="lab" style="left:${a.lx}px">${esc(a.lab)}</span></span>`}
+    h+=`</div>`;
+  }
+  if(it.tau_ev>=0&&it.tau_ev<=L)h+=`<span class="tau" style="left:${X(it.tau_ev)}px;height:${axisY}px"></span><span class="taulab" style="left:${X(it.tau_ev)}px;top:${axisY-14}px">τ_ev</span>`;
+  h+=`<div class="axis" style="top:${axisY}px"></div>`;
+  const step=L<=16?1:L<=32?2:5;
+  for(let s=0;s<=L+1e-6;s+=step)h+=`<span class="tick" style="left:${X(s)}px;top:${axisY+2}px">${s}</span>`;
+  h+=`<span class="ph" id="ph" style="left:0;height:${axisY}px"></span><span class="hit" id="hit"></span>`;
+  const tl=$("tl");tl.style.height=H+"px";tl.innerHTML=h;
+  drawWave(it);
+  $("rule2").textContent="默认为准，不用按。虚线应落在"+(it.family==="F1"?"声音和发声动作都已出现之后约 0.5 秒"
+    :it.label==="before it started"?"动作刚开始后约 0.5 秒":"声音刚响起后约 0.5 秒")+"；明显偏离超过 1 秒时，先按 w 或 e，再判 H1。";
+  $("note").value=it.judgement?it.judgement.note||"":"";
+  renderButtons();renderList();$("saved").textContent="";
+  const v=$("v");
+  if(v){
+    const tick=()=>{$("ph").style.left=X(v.currentTime)+"px";raf=requestAnimationFrame(tick)};
+    v.addEventListener("play",()=>{if(raf)cancelAnimationFrame(raf);tick()});
+    v.addEventListener("pause",()=>{if(raf)cancelAnimationFrame(raf);$("ph").style.left=X(v.currentTime)+"px"});
+    v.addEventListener("seeked",()=>{$("ph").style.left=X(v.currentTime)+"px"});
+    $("hit").onclick=e=>{const r=tl.getBoundingClientRect();v.currentTime=(e.clientX-r.left)/W*L;v.play()};
+    tl.querySelectorAll(".bar").forEach(b=>b.onclick=()=>{v.currentTime=+b.dataset.s;v.play()});
+    v.addEventListener("loadedmetadata",()=>{if(items[cur]===it){v.currentTime=startAt(it);v.play().catch(()=>{})}},{once:true});
+  }
+  const nx=items[k+1];if(nx&&nx.clip_ready)fetch(nx.clip).catch(()=>{});
+}
+async function drawWave(it){
+  const cv=$("wf"),g=cv.getContext("2d");g.fillStyle="#EEF1F4";g.fillRect(0,0,cv.width,cv.height);
+  if(!it.clip_ready)return;
+  try{
+    audioCtx=audioCtx||new AudioContext();
+    const buf=await audioCtx.decodeAudioData(await (await fetch(it.clip)).arrayBuffer());
+    if(items[cur]!==it)return;
+    const d=buf.getChannelData(0),n=cv.width,per=Math.max(1,Math.floor(d.length/n)),pk=new Float32Array(n);
+    for(let i=0;i<n;i++){let m=0;for(let j=i*per,e=Math.min(d.length,j+per);j<e;j++){const a=Math.abs(d[j]);if(a>m)m=a}pk[i]=m}
+    let mx=0;for(const p of pk)mx=Math.max(mx,p);mx=mx||1;
+    g.clearRect(0,0,n,cv.height);g.fillStyle="#5A616C";
+    const mid=cv.height/2;for(let i=0;i<n;i++){const h=Math.max(1,pk[i]/mx*(cv.height-6)/2);g.fillRect(i,mid-h,1,2*h)}
+  }catch(e){}
+}
+function renderButtons(){
+  const j=items[cur].judgement||{};
+  $("h1").innerHTML=H1.map(l=>`<button data-v="${l[0]}" class="${j.h1===l[0]?"on":""}"><kbd>${l[2]}</kbd>${l[1]}</button>`).join("");
+  $("h1").querySelectorAll("button").forEach(b=>b.onclick=()=>judge({h1:b.dataset.v}));
+  const h2=j.h2&&j.h2!=="default"?j.h2:"";
+  $("h2").innerHTML=H2.map(l=>`<button data-v="${l[0]}" class="${h2===l[0]?"on":!h2&&l[0]==="ok"?"def":""}"><kbd>${l[2]}</kbd>${!h2&&l[0]==="ok"?l[1].replace("）","，默认）"):l[1]}</button>`).join("");
+  $("h2").querySelectorAll("button").forEach(b=>b.onclick=()=>judge({h2:b.dataset.v}));
+}
+async function judge(upd){
+  const it=items[cur],j=Object.assign({h1:"",h2:"",note:""},it.judgement||{},upd,{note:$("note").value});
+  if(j.h1&&!j.h2)j.h2="default";
+  it.judgement=j;renderButtons();renderList();
+  const r=await (await fetch("/api/judge",{method:"POST",body:JSON.stringify({idx:it.idx,h1:j.h1,h2:j.h2,note:j.note})})).json();
+  if(items[cur]===it)$("saved").textContent=`已保存（共 ${r.n} 条）`;
+  if(upd.h1&&cur<items.length-1)setTimeout(()=>{if(items[cur]===it)show(cur+1)},300);
+}
+function seek(t){const v=$("v");if(v){v.currentTime=Math.max(0,t);v.play()}}
+$("p0").onclick=()=>seek(0);
+$("p1").onclick=()=>seek(startAt(items[cur]));
+$("p2").onclick=()=>seek(items[cur].tau_ev-2);
+$("note").addEventListener("change",()=>judge({note:$("note").value}));
+document.addEventListener("keydown",e=>{
+  if(e.target.tagName==="TEXTAREA"||!items.length||e.metaKey||e.ctrlKey)return;
+  const v=$("v"),i1=H1.find(l=>l[2]===e.key),i2=H2.find(l=>l[2]===e.key);
+  if(i1)judge({h1:i1[0]});
+  else if(i2)judge({h2:i2[0]});
+  else if(e.key==="ArrowRight"||e.key==="j"){if(cur<items.length-1)show(cur+1)}
+  else if(e.key==="ArrowLeft"||e.key==="k"){if(cur>0)show(cur-1)}
+  else if(e.key===" "&&v){e.preventDefault();v.paused?v.play():v.pause()}
+  else if(e.key==="r")seek(0);
+  else if(e.key==="s")seek(startAt(items[cur]));
+  else if(e.key==="t")seek(items[cur].tau_ev-2);
+});
+load();
+</script>
+</body>
+</html>

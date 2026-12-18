@@ -1,0 +1,25 @@
+base: ../base.yaml
+backbone:
+  name: qwen3omni30b
+  ckpt: Qwen3-Omni-30B-A3B-Instruct
+  lora_r: 16
+  lora_alpha: 32
+  max_pixels: 87808
+  lora_targets:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+cpa:
+  n_layers: 4
+  n_heads: 4
+  head_index_file: artifacts/heads/qwen3omni30b.json
+  enabled: false
+train_data:
+  cigt_root: artifacts/cigt/khat_c1
+controller:
+  type: immediate
+train:
+  objective: answer_sft
+model:
+  temporal_encoding: true

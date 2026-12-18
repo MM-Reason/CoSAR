@@ -1,0 +1,44 @@
+base: ../base.yaml
+backbone:
+  name: stub
+  d_model: 64
+  n_layers: 4
+  n_heads: 4
+device: cpu
+seed: 0
+stream:
+  frame_hw:
+  - 16
+  - 16
+  context_s: 4.0
+  max_wait_s: 3.0
+data:
+  media: synthetic
+coupling:
+  table: synthetic
+  synthetic:
+    n_sound: 4
+    n_action: 3
+    M: 3
+cpa:
+  n_layers: 2
+  n_heads: 2
+train:
+  steps: 3
+  steps_stage2: 2
+  G: 4
+  log_every: 1
+  save_every: 0
+  det_annotations: false
+  groups_per_step: 1
+train_data:
+  cigt_root: bench/out/v3_local
+  omega: 0.0
+  natural: []
+  families:
+  - F3
+  - F4
+calibration:
+  limit: 4
+  max_steps: 6
+out_dir: runs/smoke

@@ -1,0 +1,13 @@
+base: ../base.yaml
+backbone:
+  name: qwen25omni7b
+  ckpt: Qwen2.5-Omni-7B
+  lora_r: 16
+  lora_alpha: 32
+  max_pixels: 87808
+cpa:
+  n_layers: 4
+  n_heads: 4
+  head_index_file: artifacts/heads/qwen25omni7b.json
+train_data:
+  cigt_root: artifacts/cigt/khat_c1

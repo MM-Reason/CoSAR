@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cosar"
+version = "0.1.0"
+description = "Code for Coupling-Aware Streaming Audio-Visual Reasoning (CoSAR) and SAVR-Bench experiments"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas", "pyyaml", "torch"]
+
+[project.optional-dependencies]
+gpu = ["transformers", "peft", "accelerate", "soundfile", "librosa", "pillow"]
+analysis = ["matplotlib", "scikit-learn"]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+include = ["cosar*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,110 @@
+config	table_or_figure	row	stages	controllers_evaluated
+main/minicpmo45_zeroshot.yaml	tab:main	minicpmo45 / zeroshot	eval	immediate;oracle
+main/minicpmo45_streamready.yaml	tab:main	minicpmo45 / streamready	3,eval	trigger
+main/minicpmo45_answer_sft.yaml	tab:main	minicpmo45 / answer_sft	1,3,eval	immediate;oracle
+main/minicpmo45_syncra.yaml	tab:main	minicpmo45 / syncra	1,3,eval	immediate;oracle
+main/minicpmo45_acpo.yaml	tab:main	minicpmo45 / acpo	1,3,eval	immediate;oracle
+main/minicpmo45_omnivinci.yaml	tab:main	minicpmo45 / omnivinci	1,3,eval	immediate;oracle
+main/minicpmo45_cosar.yaml	tab:main	minicpmo45 / cosar	0,1,2,3,eval	cha;immediate;fixed1;fixed2;fixed4;fixed8;conf;trigger;distilled
+main/qwen25omni7b_zeroshot.yaml	tab:main	qwen25omni7b / zeroshot	eval	immediate;oracle
+main/qwen25omni7b_streamready.yaml	tab:main	qwen25omni7b / streamready	3,eval	trigger
+main/qwen25omni7b_answer_sft.yaml	tab:main	qwen25omni7b / answer_sft	1,3,eval	immediate;oracle
+main/qwen25omni7b_syncra.yaml	tab:main	qwen25omni7b / syncra	1,3,eval	immediate;oracle
+main/qwen25omni7b_acpo.yaml	tab:main	qwen25omni7b / acpo	1,3,eval	immediate;oracle
+main/qwen25omni7b_omnivinci.yaml	tab:main	qwen25omni7b / omnivinci	1,3,eval	immediate;oracle
+main/qwen25omni7b_cosar.yaml	tab:main	qwen25omni7b / cosar	0,1,2,3,eval	cha;immediate;fixed1;fixed2;fixed4;fixed8;conf;trigger;distilled
+main/qwen3omni30b_zeroshot.yaml	tab:main	qwen3omni30b / zeroshot	eval	immediate;oracle
+main/qwen3omni30b_streamready.yaml	tab:main	qwen3omni30b / streamready	3,eval	trigger
+main/qwen3omni30b_answer_sft.yaml	tab:main	qwen3omni30b / answer_sft	1,3,eval	immediate;oracle
+main/qwen3omni30b_syncra.yaml	tab:main	qwen3omni30b / syncra	1,3,eval	immediate;oracle
+main/qwen3omni30b_acpo.yaml	tab:main	qwen3omni30b / acpo	1,3,eval	immediate;oracle
+main/qwen3omni30b_omnivinci.yaml	tab:main	qwen3omni30b / omnivinci	1,3,eval	immediate;oracle
+main/qwen3omni30b_cosar.yaml	tab:main	qwen3omni30b / cosar	0,1,2,3,eval	cha;immediate;fixed1;fixed2;fixed4;fixed8;conf;trigger;distilled
+ablations/cigt/nat_only.yaml	tab:abl_cigt	Natural data only	1,3,eval	oracle
+ablations/cigt/uniform.yaml	tab:abl_cigt	+ uniform insertion	1,3,eval	oracle
+ablations/cigt/khat_lags.yaml	tab:abl_cigt	+ lags from Khat	1,3,eval	oracle
+ablations/cigt/c1.yaml	tab:abl_cigt	+ cue independence (C1)	1,3,eval	oracle
+ablations/cigt/c2.yaml	tab:abl_cigt	+ group distinctness (C2)	1,3,eval	oracle
+ablations/cigt/grpo.yaml	tab:abl_cigt	+ group reward (GRPO) = full	1,2,3,eval	oracle
+ablations/cigt/K2.yaml	tab:abl_cigt + fig:sensitivity(a)	K=2	1,2,3,eval	oracle
+ablations/cigt/K3.yaml	tab:abl_cigt + fig:sensitivity(a)	K=3	1,2,3,eval	oracle
+ablations/cigt/K4.yaml	tab:abl_cigt + fig:sensitivity(a)	K=4	1,2,3,eval	oracle
+ablations/cigt/omega0.yaml	tab:abl_cigt + fig:sensitivity(a)	omega=0	1,2,3,eval	oracle
+ablations/cigt/omega0.1.yaml	tab:abl_cigt + fig:sensitivity(a)	omega=0.1	1,2,3,eval	oracle
+ablations/cigt/omega0.3.yaml	tab:abl_cigt + fig:sensitivity(a)	omega=0.3	1,2,3,eval	oracle
+ablations/cigt/omega0.5.yaml	tab:abl_cigt + fig:sensitivity(a)	omega=0.5	1,2,3,eval	oracle
+ablations/cigt/omega0.7.yaml	tab:abl_cigt + fig:sensitivity(a)	omega=0.7	1,2,3,eval	oracle
+ablations/cpa/no_prior.yaml	tab:abl_cpa	No prior	1,2,3,eval	oracle
+ablations/cpa/gauss0.yaml	tab:abl_cpa	Zero-centered Gaussian	1,2,3,eval	oracle
+ablations/cpa/sym_learned.yaml	tab:abl_cpa	Symmetric learned	1,2,3,eval	oracle
+ablations/cpa/type_agnostic.yaml	tab:abl_cpa	Type-agnostic asymmetric	1,2,3,eval	oracle
+ablations/cpa/full.yaml	tab:abl_cpa	Type-conditioned (full)	1,2,3,eval	oracle
+ablations/cpa/no_null.yaml	tab:abl_cpa	w/o null slot	1,2,3,eval	oracle
+ablations/cpa/no_prior_loss.yaml	tab:abl_cpa	w/o L_prior	1,2,3,eval	oracle
+ablations/cpa/random_init.yaml	tab:abl_cpa	Random init of psi_m	1,2,3,eval	oracle
+ablations/cpa/layers_shallow.yaml	tab:abl_cpa + fig:sensitivity(b)	layers shallow	1,2,3,eval	oracle
+ablations/cpa/layers_mid.yaml	tab:abl_cpa + fig:sensitivity(b)	layers mid	1,2,3,eval	oracle
+ablations/cpa/layers_deep.yaml	tab:abl_cpa + fig:sensitivity(b)	layers deep	1,2,3,eval	oracle
+ablations/cpa/layers_all.yaml	tab:abl_cpa + fig:sensitivity(b)	layers all	1,2,3,eval	oracle
+ablations/cpa/Lb1.yaml	fig:sensitivity(b)	L_b=1	1,2,3,eval	oracle
+ablations/cpa/Lb2.yaml	fig:sensitivity(b)	L_b=2	1,2,3,eval	oracle
+ablations/cpa/Lb4.yaml	fig:sensitivity(b)	L_b=4	1,2,3,eval	oracle
+ablations/cpa/Lb8.yaml	fig:sensitivity(b)	L_b=8	1,2,3,eval	oracle
+ablations/cpa/Hb1.yaml	tab:abl_cpa + fig:sensitivity(b)	H_b=1	1,2,3,eval	oracle
+ablations/cpa/Hb2.yaml	tab:abl_cpa + fig:sensitivity(b)	H_b=2	1,2,3,eval	oracle
+ablations/cpa/Hb4.yaml	tab:abl_cpa + fig:sensitivity(b)	H_b=4	1,2,3,eval	oracle
+ablations/cpa/Hb8.yaml	tab:abl_cpa + fig:sensitivity(b)	H_b=8	1,2,3,eval	oracle
+ablations/cpa/M2.yaml	tab:abl_cpa + fig:sensitivity(b)	M=2	0(M=2),1,2,3,eval	oracle
+ablations/cpa/M3.yaml	tab:abl_cpa + fig:sensitivity(b)	M=3	0(M=3),1,2,3,eval	oracle
+ablations/cpa/M4.yaml	tab:abl_cpa + fig:sensitivity(b)	M=4	0(M=4),1,2,3,eval	oracle
+ablations/cpa/M5.yaml	tab:abl_cpa + fig:sensitivity(b)	M=5	0(M=5),1,2,3,eval	oracle
+ablations/cpa/M6.yaml	tab:abl_cpa + fig:sensitivity(b)	M=6	0(M=6),1,2,3,eval	oracle
+ablations/cha/immediate.yaml	tab:abl_cha + fig:frontier	immediate	eval(ckpt of main/minicpmo45_cosar)	immediate
+ablations/cha/fixed1.yaml	tab:abl_cha + fig:frontier	fixed1	eval(ckpt of main/minicpmo45_cosar)	fixed1
+ablations/cha/fixed2.yaml	tab:abl_cha + fig:frontier	fixed2	eval(ckpt of main/minicpmo45_cosar)	fixed2
+ablations/cha/fixed4.yaml	tab:abl_cha + fig:frontier	fixed4	eval(ckpt of main/minicpmo45_cosar)	fixed4
+ablations/cha/fixed8.yaml	tab:abl_cha + fig:frontier	fixed8	eval(ckpt of main/minicpmo45_cosar)	fixed8
+ablations/cha/conf.yaml	tab:abl_cha + fig:frontier	conf	eval(ckpt of main/minicpmo45_cosar)	conf
+ablations/cha/trigger.yaml	tab:abl_cha + fig:frontier	trigger	eval(ckpt of main/minicpmo45_cosar)	trigger
+ablations/cha/hazard_agnostic.yaml	tab:abl_cha + fig:frontier	hazard_agnostic	eval(ckpt of main/minicpmo45_cosar)	hazard_agnostic
+ablations/cha/hazard_typed.yaml	tab:abl_cha + fig:frontier	hazard_typed	eval(ckpt of main/minicpmo45_cosar)	hazard_typed
+ablations/cha/hazard_typed_offscreen.yaml	tab:abl_cha + fig:frontier	hazard_typed_offscreen	eval(ckpt of main/minicpmo45_cosar)	hazard_typed_offscreen
+ablations/cha/distilled.yaml	tab:abl_cha + fig:frontier	distilled	eval(ckpt of main/minicpmo45_cosar)	distilled
+ablations/cha/rule_distilled.yaml	tab:abl_cha + fig:frontier	rule_distilled	eval(ckpt of main/minicpmo45_cosar)	rule_distilled
+ablations/cha/oracle.yaml	tab:abl_cha + fig:frontier	oracle	eval(ckpt of main/minicpmo45_cosar)	oracle
+ablations/factorial/cigt0_cpa0_cha0.yaml	tab:factorial	CIGT=0 CPA=0 CHA=0	1,3,eval	immediate
+ablations/factorial/cigt0_cpa0_cha1.yaml	tab:factorial	CIGT=0 CPA=0 CHA=1	1,3,eval (shares training with cha0/cha1 twin)	cha
+ablations/factorial/cigt0_cpa1_cha0.yaml	tab:factorial	CIGT=0 CPA=1 CHA=0	1,3,eval	immediate
+ablations/factorial/cigt0_cpa1_cha1.yaml	tab:factorial	CIGT=0 CPA=1 CHA=1	1,3,eval (shares training with cha0/cha1 twin)	cha
+ablations/factorial/cigt1_cpa0_cha0.yaml	tab:factorial	CIGT=1 CPA=0 CHA=0	1,2,3,eval	immediate
+ablations/factorial/cigt1_cpa0_cha1.yaml	tab:factorial	CIGT=1 CPA=0 CHA=1	1,2,3,eval (shares training with cha0/cha1 twin)	cha
+ablations/factorial/cigt1_cpa1_cha0.yaml	tab:factorial	CIGT=1 CPA=1 CHA=0	1,2,3,eval	immediate
+ablations/factorial/cigt1_cpa1_cha1.yaml	tab:factorial	CIGT=1 CPA=1 CHA=1	1,2,3,eval (shares training with cha0/cha1 twin)	cha
+sweeps/rho/rho0.yaml	fig:rq_audio(b)	rho=0	1,3,eval	immediate;cha
+sweeps/rho/rho0.05.yaml	fig:rq_audio(b)	rho=0.05	1,3,eval	immediate;cha
+sweeps/rho/rho0.1.yaml	fig:rq_audio(b)	rho=0.1	1,3,eval	immediate;cha
+sweeps/rho/rho0.2.yaml	fig:rq_audio(b)	rho=0.2	1,3,eval	immediate;cha
+sweeps/rho/rho0.4.yaml	fig:rq_audio(b)	rho=0.4	1,3,eval	immediate;cha
+sweeps/rho/rho0.7.yaml	fig:rq_audio(b)	rho=0.7	1,3,eval	immediate;cha
+sweeps/rho/rho1.yaml	fig:rq_audio(b)	rho=1	1,3,eval	immediate;cha
+sweeps/ngroups/n1000.yaml	tab:transfer (lower)	1000 groups	1,2,3,eval	cha
+sweeps/ngroups/n3000.yaml	tab:transfer (lower)	3000 groups	1,2,3,eval	cha
+sweeps/ngroups/n10000.yaml	tab:transfer (lower)	10000 groups	1,2,3,eval	cha
+sweeps/ngroups/n30000.yaml	tab:transfer (lower)	30000 groups	1,2,3,eval	cha
+sweeps/lambda/lam0.005.yaml	fig:frontier + lambda selection	lambda=0.005	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.01.yaml	fig:frontier + lambda selection	lambda=0.01	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.02.yaml	fig:frontier + lambda selection	lambda=0.02	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.05.yaml	fig:frontier + lambda selection	lambda=0.05	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.1.yaml	fig:frontier + lambda selection	lambda=0.1	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.2.yaml	fig:frontier + lambda selection	lambda=0.2	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda/lam0.5.yaml	fig:frontier + lambda selection	lambda=0.5	eval(dev and test, ckpt of main/minicpmo45_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.005.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.005	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.01.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.01	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.02.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.02	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.05.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.05	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.1.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.1	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.2.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.2	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+sweeps/lambda_qwen3omni30b/qwen3omni30b_lam0.5.yaml	lambda selection (Qwen3-Omni-30B-A3B)	lambda=0.5	eval(dev, ckpt of main/qwen3omni30b_cosar)	cha
+smoke/stub_cosar.yaml	smoke	CPU smoke run of stages 1-3 and Algorithm 1	1,2,3,eval	cha;immediate
+smoke/qwen3omni30b_acpo_smoke.yaml	smoke	GPU memory and speed check of qwen3omni30b / acpo (20 + 4 steps)	1,3,eval	immediate;trigger
+smoke/qwen3omni30b_cosar_smoke.yaml	smoke	GPU memory and speed check of qwen3omni30b / cosar (20 + 4 steps)	1,2,3,eval	cha;oracle

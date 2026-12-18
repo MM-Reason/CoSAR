@@ -1,0 +1,106 @@
+# Defaults shared by every experiment. Hyperparameters that the manuscript leaves open (Appendix, "Planned") are
+# marked "choice"; they are the values to report once the runs are done.
+seed: 0
+device: cuda
+
+stream:
+  chunk_s: 0.5
+  fps: 2.0
+  frame_hw: [224, 400]
+  context_s: 60.0        # choice: stream history kept before tau_q
+  max_wait_s: 20.0       # choice: the stream ends max(tau_q, tau_ev) + max_wait_s after the query
+  stream_form: true
+
+data:
+  media: ffmpeg
+  bench_out: bench/out/v3_full
+  bench_layout: release   # bench/out/v3_full/release/savr_<pool>.jsonl (probe-filtered); per_family reads f*_groups_<pool>.jsonl
+  render_root: bench/render_v2_local
+  paraphrase: null
+
+coupling:
+  table: artifacts        # artifacts/coupling/khat.npz from Stage 0; falls back to the pilot fits if missing
+  path: artifacts/coupling/khat.npz
+  fit_sound: coupling_estimation/results/fit_sound_heldout.pkl   # train-pool fit of bench step 6 (partition.json "fit"); never fit_sound.pkl
+  fit_visual: coupling_estimation/results/fit_visual.pkl
+
+cpa:
+  enabled: true
+  n_layers: 4             # L_b, choice
+  n_heads: 4              # H_b, choice
+  layers: deep
+  head_index: null
+  head_index_file: null   # artifacts/heads/<backbone>.json from cosar.eval.attention --mode heads (largest AV mass on dev)
+  prior_form: type_conditioned
+  init: khat
+  T_W: 8.0
+  p_min: 0.001
+  null_slot: true
+
+model:
+  temporal_encoding: false
+
+train:
+  objective: cosar
+  lr: 1.0e-4              # choice
+  lr_stage2: 2.0e-5       # choice
+  weight_decay: 0.0
+  warmup: 50
+  steps: 3000             # Stage 1 optimizer steps, choice
+  grad_accum: 1
+  natural_batch: 4
+  w_d: 0.5                # choice
+  w_p: 0.1                # choice
+  w_c: 0.1                # SyncRA-style contrast weight
+  w_pref: 1.0             # ACPO-style preference weight
+  dpo_beta: 0.1
+  clip_grad: 1.0
+  log_every: 10
+  save_every: 1000
+  steps_stage2: 1000      # choice
+  groups_per_step: 2
+  G: 8                    # choice
+  nu: 1.0                 # choice
+  group_reward: true
+  eps_clip: 0.2
+  w_kl: 0.04
+  sample_temperature: 1.0
+  ppo_epochs: 1
+  det_annotations: true
+
+train_data:
+  cigt_root: bench/out/v3_local
+  families: null
+  K: null
+  n_groups: null
+  group_mode: whole
+  omega: 0.3              # share of natural batches, choice
+  rho: null
+  natural:
+    - {type: epic_visual, n: 4000, videos_from_pool: train}
+  timings: null
+  natural_only: false
+  stream_form: true
+
+controller:
+  type: cha
+  lam: 0.05               # selected on dev by cosar.eval.select_lambda
+  eta_arr: 0.5
+  eta_null: 0.5
+  anchor_thr: 0.5
+  deadline: argmax
+
+calibration:
+  lam: 0.05
+  horizon: 30.0
+  max_steps: 24
+  limit: 0
+
+eval:
+  clock: paused
+  speed: 1.0
+  max_lag: null
+  families: null
+  timings: null
+  ckpt: null
+  calib: null

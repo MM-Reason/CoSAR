@@ -1,0 +1,2348 @@
+[
+ {
+  "idx": 1,
+  "video_id": "P02_118",
+  "clip": "clips/01_P02_118.mp4",
+  "clip_start": 219.248,
+  "clip_len": 8.0,
+  "sound_t": 4.049,
+  "action_t": 3.952,
+  "sound_onset_hms": "00:03:43.297",
+  "action_start_hms": "00:03:43.200",
+  "sound_class": "stir / mix / whisk",
+  "sound_description": "stir / mix / whisk food",
+  "matched_action": "stir pistachio in blender",
+  "posterior": 0.9772,
+  "null_posterior": 0.0219,
+  "candidates": [
+   {
+    "t": -0.02,
+    "lag": 4.07,
+    "narration": "remove blender lid",
+    "matched": false
+   },
+   {
+    "t": 2.3,
+    "lag": 1.75,
+    "narration": "pick up knife",
+    "matched": false
+   },
+   {
+    "t": 3.22,
+    "lag": 0.83,
+    "narration": "open blender cover",
+    "matched": false
+   },
+   {
+    "t": 3.95,
+    "lag": 0.1,
+    "narration": "stir pistachio in blender",
+    "matched": true
+   },
+   {
+    "t": 10.44,
+    "lag": -6.39,
+    "narration": "close blender cover",
+    "matched": false
+   },
+   {
+    "t": 10.75,
+    "lag": -6.7,
+    "narration": "put down knife",
+    "matched": false
+   },
+   {
+    "t": 11.75,
+    "lag": -7.7,
+    "narration": "pick up lid",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 2,
+  "video_id": "P04_113",
+  "clip": "clips/02_P04_113.mp4",
+  "clip_start": 386.198,
+  "clip_len": 8.0,
+  "sound_t": 4.079,
+  "action_t": 3.922,
+  "sound_onset_hms": "00:06:30.277",
+  "action_start_hms": "00:06:30.120",
+  "sound_class": "water",
+  "sound_description": "tap running",
+  "matched_action": "empty water from saucepan",
+  "posterior": 0.7394,
+  "null_posterior": 0.2353,
+  "candidates": [
+   {
+    "t": -2.52,
+    "lag": 6.6,
+    "narration": "put oven dish in dishwasher",
+    "matched": false
+   },
+   {
+    "t": 3.32,
+    "lag": 0.76,
+    "narration": "pick up saucepan",
+    "matched": false
+   },
+   {
+    "t": 3.92,
+    "lag": 0.16,
+    "narration": "empty water from saucepan",
+    "matched": true
+   },
+   {
+    "t": 6.14,
+    "lag": -2.06,
+    "narration": "open dishwasher drawer",
+    "matched": false
+   },
+   {
+    "t": 7.14,
+    "lag": -3.06,
+    "narration": "put saucepan in dishwasher",
+    "matched": false
+   },
+   {
+    "t": 8.64,
+    "lag": -4.56,
+    "narration": "close dishwasher drawer",
+    "matched": false
+   },
+   {
+    "t": 9.21,
+    "lag": -5.13,
+    "narration": "pick up spoon and fork",
+    "matched": false
+   },
+   {
+    "t": 11.39,
+    "lag": -7.31,
+    "narration": "pick up fork",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 3,
+  "video_id": "P14_08",
+  "clip": "clips/03_P14_08.mp4",
+  "clip_start": 48.078,
+  "clip_len": 8.0,
+  "sound_t": 4.377,
+  "action_t": 3.623,
+  "sound_onset_hms": "00:00:52.455",
+  "action_start_hms": "00:00:51.700",
+  "sound_class": "open / close",
+  "sound_description": "drag / move / pull object",
+  "matched_action": "open fridge",
+  "posterior": 0.9529,
+  "null_posterior": 0.0454,
+  "candidates": [
+   {
+    "t": -0.19,
+    "lag": 4.56,
+    "narration": "take fork",
+    "matched": false
+   },
+   {
+    "t": 3.62,
+    "lag": 0.75,
+    "narration": "open fridge",
+    "matched": true
+   },
+   {
+    "t": 6.97,
+    "lag": -2.59,
+    "narration": "take eggs",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 4,
+  "video_id": "P22_101",
+  "clip": "clips/04_P22_101.mp4",
+  "clip_start": 26.033,
+  "clip_len": 8.0,
+  "sound_t": 4.264,
+  "action_t": 3.737,
+  "sound_onset_hms": "00:00:30.297",
+  "action_start_hms": "00:00:29.770",
+  "sound_class": "open / close",
+  "sound_description": "open / close drawer",
+  "matched_action": "open drawer",
+  "posterior": 0.8202,
+  "null_posterior": 0.1187,
+  "candidates": [
+   {
+    "t": -1.84,
+    "lag": 6.11,
+    "narration": "put down glass",
+    "matched": false
+   },
+   {
+    "t": 0.77,
+    "lag": 3.5,
+    "narration": "pick up cloth",
+    "matched": false
+   },
+   {
+    "t": 1.66,
+    "lag": 2.61,
+    "narration": "dry hands",
+    "matched": false
+   },
+   {
+    "t": 3.17,
+    "lag": 1.1,
+    "narration": "put down cloth",
+    "matched": false
+   },
+   {
+    "t": 3.74,
+    "lag": 0.53,
+    "narration": "open drawer",
+    "matched": true
+   },
+   {
+    "t": 5.15,
+    "lag": -0.88,
+    "narration": "pick up teaspoon",
+    "matched": false
+   },
+   {
+    "t": 5.93,
+    "lag": -1.66,
+    "narration": "close drawer",
+    "matched": false
+   },
+   {
+    "t": 8.48,
+    "lag": -4.21,
+    "narration": "open jar",
+    "matched": false
+   },
+   {
+    "t": 9.84,
+    "lag": -5.57,
+    "narration": "put down teaspoon",
+    "matched": false
+   },
+   {
+    "t": 9.92,
+    "lag": -5.65,
+    "narration": "put down lid",
+    "matched": false
+   },
+   {
+    "t": 11.34,
+    "lag": -7.07,
+    "narration": "open jar",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 5,
+  "video_id": "P01_18",
+  "clip": "clips/05_P01_18.mp4",
+  "clip_start": 1196.898,
+  "clip_len": 8.0,
+  "sound_t": 4.078,
+  "action_t": 3.922,
+  "sound_onset_hms": "00:20:00.976",
+  "action_start_hms": "00:20:00.820",
+  "sound_class": "open / close",
+  "sound_description": "open / close drawer",
+  "matched_action": "close cupboard",
+  "posterior": 0.8982,
+  "null_posterior": 0.0429,
+  "candidates": [
+   {
+    "t": -3.22,
+    "lag": 7.3,
+    "narration": "put down tablecloth",
+    "matched": false
+   },
+   {
+    "t": 1.16,
+    "lag": 2.92,
+    "narration": "open cupboard",
+    "matched": false
+   },
+   {
+    "t": 2.26,
+    "lag": 1.82,
+    "narration": "take plate",
+    "matched": false
+   },
+   {
+    "t": 3.92,
+    "lag": 0.16,
+    "narration": "close cupboard",
+    "matched": true
+   },
+   {
+    "t": 5.09,
+    "lag": -1.01,
+    "narration": "put down plate",
+    "matched": false
+   },
+   {
+    "t": 9.38,
+    "lag": -5.3,
+    "narration": "open drawer",
+    "matched": false
+   },
+   {
+    "t": 11.01,
+    "lag": -6.93,
+    "narration": "take spoon",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 6,
+  "video_id": "P04_110",
+  "clip": "clips/06_P04_110.mp4",
+  "clip_start": 200.767,
+  "clip_len": 8.0,
+  "sound_t": 4.296,
+  "action_t": 3.703,
+  "sound_onset_hms": "00:03:25.063",
+  "action_start_hms": "00:03:24.470",
+  "sound_class": "stir / mix / whisk",
+  "sound_description": "stir / mix / whisk food",
+  "matched_action": "stir mixture with teaspoon",
+  "posterior": 0.7732,
+  "null_posterior": 0.0813,
+  "candidates": [
+   {
+    "t": -1.33,
+    "lag": 5.62,
+    "narration": "pick up spatula",
+    "matched": false
+   },
+   {
+    "t": -0.43,
+    "lag": 4.72,
+    "narration": "stir broccoli in pan",
+    "matched": false
+   },
+   {
+    "t": 3.26,
+    "lag": 1.03,
+    "narration": "put down spatula",
+    "matched": false
+   },
+   {
+    "t": 3.7,
+    "lag": 0.59,
+    "narration": "stir mixture with teaspoon",
+    "matched": true
+   },
+   {
+    "t": 5.46,
+    "lag": -1.17,
+    "narration": "dip finger in mixture",
+    "matched": false
+   },
+   {
+    "t": 6.55,
+    "lag": -2.26,
+    "narration": "lick finger",
+    "matched": false
+   },
+   {
+    "t": 7.95,
+    "lag": -3.66,
+    "narration": "stir mixture with teaspoon",
+    "matched": false
+   },
+   {
+    "t": 11.58,
+    "lag": -7.29,
+    "narration": "dip finger on spoon",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 7,
+  "video_id": "P27_101",
+  "clip": "clips/07_P27_101.mp4",
+  "clip_start": 1008.139,
+  "clip_len": 8.0,
+  "sound_t": 4.33,
+  "action_t": 3.67,
+  "sound_onset_hms": "00:16:52.469",
+  "action_start_hms": "00:16:51.810",
+  "sound_class": "slide object",
+  "sound_description": "drag / move / pull object",
+  "matched_action": "pick up towel",
+  "posterior": 0.3078,
+  "null_posterior": 0.6731,
+  "candidates": [
+   {
+    "t": 0.87,
+    "lag": 3.46,
+    "narration": "put down tea towel",
+    "matched": false
+   },
+   {
+    "t": 1.81,
+    "lag": 2.52,
+    "narration": "fold towel",
+    "matched": false
+   },
+   {
+    "t": 3.67,
+    "lag": 0.66,
+    "narration": "pick up towel",
+    "matched": true
+   },
+   {
+    "t": 5.55,
+    "lag": -1.22,
+    "narration": "open drawer",
+    "matched": false
+   },
+   {
+    "t": 7.4,
+    "lag": -3.07,
+    "narration": "put down tea towel",
+    "matched": false
+   },
+   {
+    "t": 8.62,
+    "lag": -4.29,
+    "narration": "close drawer",
+    "matched": false
+   },
+   {
+    "t": 9.81,
+    "lag": -5.48,
+    "narration": "pick up towel",
+    "matched": false
+   },
+   {
+    "t": 10.58,
+    "lag": -6.25,
+    "narration": "fold towel",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 8,
+  "video_id": "P01_105",
+  "clip": "clips/08_P01_105.mp4",
+  "clip_start": 1328.96,
+  "clip_len": 10.879,
+  "sound_t": 8.379,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:22:17.339",
+  "action_start_hms": "00:22:11.460",
+  "sound_class": "metal / paper collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "attach scissors onto magnetic strip",
+  "posterior": 0.3985,
+  "null_posterior": 0.2316,
+  "candidates": [
+   {
+    "t": 1.28,
+    "lag": 7.1,
+    "narration": "pick up noodles",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 5.88,
+    "narration": "attach scissors onto magnetic strip",
+    "matched": true
+   },
+   {
+    "t": 3.77,
+    "lag": 4.61,
+    "narration": "throw piece of plastic",
+    "matched": false
+   },
+   {
+    "t": 5.05,
+    "lag": 3.33,
+    "narration": "open bag",
+    "matched": false
+   },
+   {
+    "t": 7.68,
+    "lag": 0.7,
+    "narration": "put noodles into saucepan",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 9,
+  "video_id": "P03_09",
+  "clip": "clips/09_P03_09.mp4",
+  "clip_start": 548.983,
+  "clip_len": 8.0,
+  "sound_t": 4.483,
+  "action_t": 3.517,
+  "sound_onset_hms": "00:09:13.466",
+  "action_start_hms": "00:09:12.500",
+  "sound_class": "plastic-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "put sponge",
+  "posterior": 0.4498,
+  "null_posterior": 0.5115,
+  "candidates": [
+   {
+    "t": 3.52,
+    "lag": 0.97,
+    "narration": "put sponge",
+    "matched": true
+   },
+   {
+    "t": 4.62,
+    "lag": -0.13,
+    "narration": "wash hands",
+    "matched": false
+   },
+   {
+    "t": 8.47,
+    "lag": -3.98,
+    "narration": "rinse bowl",
+    "matched": false
+   },
+   {
+    "t": 12.32,
+    "lag": -7.83,
+    "narration": "rinse sink",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 10,
+  "video_id": "P27_101",
+  "clip": "clips/10_P27_101.mp4",
+  "clip_start": 199.287,
+  "clip_len": 8.0,
+  "sound_t": 4.208,
+  "action_t": 3.792,
+  "sound_onset_hms": "00:03:23.495",
+  "action_start_hms": "00:03:23.080",
+  "sound_class": "metal-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "put down spatula",
+  "posterior": 0.3875,
+  "null_posterior": 0.5912,
+  "candidates": [
+   {
+    "t": -3.1,
+    "lag": 7.31,
+    "narration": "put down cutting board",
+    "matched": false
+   },
+   {
+    "t": -1.32,
+    "lag": 5.53,
+    "narration": "close drawer",
+    "matched": false
+   },
+   {
+    "t": 2.17,
+    "lag": 2.03,
+    "narration": "pick up spatula",
+    "matched": false
+   },
+   {
+    "t": 3.79,
+    "lag": 0.42,
+    "narration": "put down spatula",
+    "matched": true
+   },
+   {
+    "t": 7.27,
+    "lag": -3.06,
+    "narration": "pick up spoon",
+    "matched": false
+   },
+   {
+    "t": 8.19,
+    "lag": -3.98,
+    "narration": "open drawer",
+    "matched": false
+   },
+   {
+    "t": 9.51,
+    "lag": -5.31,
+    "narration": "close drawer",
+    "matched": false
+   },
+   {
+    "t": 11.68,
+    "lag": -7.47,
+    "narration": "put down spoon",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 11,
+  "video_id": "P30_111",
+  "clip": "clips/11_P30_111.mp4",
+  "clip_start": 837.505,
+  "clip_len": 8.0,
+  "sound_t": 4.155,
+  "action_t": 3.845,
+  "sound_onset_hms": "00:14:01.660",
+  "action_start_hms": "00:14:01.350",
+  "sound_class": "metal-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "put v60 on drying rack",
+  "posterior": 0.6311,
+  "null_posterior": 0.3548,
+  "candidates": [
+   {
+    "t": -3.21,
+    "lag": 7.36,
+    "narration": "put down sponge",
+    "matched": false
+   },
+   {
+    "t": 3.85,
+    "lag": 0.31,
+    "narration": "put v60 on drying rack",
+    "matched": true
+   },
+   {
+    "t": 4.52,
+    "lag": -0.37,
+    "narration": "turn off tap",
+    "matched": false
+   },
+   {
+    "t": 5.19,
+    "lag": -1.03,
+    "narration": "empty washing up bowl",
+    "matched": false
+   },
+   {
+    "t": 8.64,
+    "lag": -4.49,
+    "narration": "pick up container",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 12,
+  "video_id": "P22_108",
+  "clip": "clips/12_P22_108.mp4",
+  "clip_start": 168.504,
+  "clip_len": 8.0,
+  "sound_t": 4.073,
+  "action_t": 3.927,
+  "sound_onset_hms": "00:02:52.577",
+  "action_start_hms": "00:02:52.430",
+  "sound_class": "water",
+  "sound_description": "tap running",
+  "matched_action": "rinse bowl",
+  "posterior": 0.6097,
+  "null_posterior": 0.3481,
+  "candidates": [
+   {
+    "t": -2.92,
+    "lag": 7.0,
+    "narration": "pick up spoon",
+    "matched": false
+   },
+   {
+    "t": -2.42,
+    "lag": 6.5,
+    "narration": "rinse spoons",
+    "matched": false
+   },
+   {
+    "t": 0.29,
+    "lag": 3.79,
+    "narration": "put down spoons",
+    "matched": false
+   },
+   {
+    "t": 1.57,
+    "lag": 2.51,
+    "narration": "empty bowl",
+    "matched": false
+   },
+   {
+    "t": 2.4,
+    "lag": 1.68,
+    "narration": "adjust straw",
+    "matched": false
+   },
+   {
+    "t": 3.93,
+    "lag": 0.15,
+    "narration": "rinse bowl",
+    "matched": true
+   },
+   {
+    "t": 6.03,
+    "lag": -1.95,
+    "narration": "put down bowl",
+    "matched": false
+   },
+   {
+    "t": 7.29,
+    "lag": -3.21,
+    "narration": "pick up sponge",
+    "matched": false
+   },
+   {
+    "t": 8.25,
+    "lag": -4.17,
+    "narration": "rinse sponge",
+    "matched": false
+   },
+   {
+    "t": 10.31,
+    "lag": -6.23,
+    "narration": "rinse hand",
+    "matched": false
+   },
+   {
+    "t": 10.73,
+    "lag": -6.65,
+    "narration": "put down sponge",
+    "matched": false
+   },
+   {
+    "t": 11.96,
+    "lag": -7.88,
+    "narration": "rinse cloth",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 13,
+  "video_id": "P30_07",
+  "clip": "clips/13_P30_07.mp4",
+  "clip_start": 67.854,
+  "clip_len": 8.0,
+  "sound_t": 3.154,
+  "action_t": 4.846,
+  "sound_onset_hms": "00:01:11.008",
+  "action_start_hms": "00:01:12.700",
+  "sound_class": "ceramic / wood collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "put mug",
+  "posterior": 0.1678,
+  "null_posterior": 0.653,
+  "candidates": [
+   {
+    "t": -4.41,
+    "lag": 7.57,
+    "narration": "continue drying mug",
+    "matched": false
+   },
+   {
+    "t": -0.96,
+    "lag": 4.12,
+    "narration": "continue drying mug",
+    "matched": false
+   },
+   {
+    "t": 1.64,
+    "lag": 1.52,
+    "narration": "hang tea towel",
+    "matched": false
+   },
+   {
+    "t": 4.85,
+    "lag": -1.69,
+    "narration": "put mug",
+    "matched": true
+   },
+   {
+    "t": 5.49,
+    "lag": -2.33,
+    "narration": "take v60",
+    "matched": false
+   },
+   {
+    "t": 6.53,
+    "lag": -3.37,
+    "narration": "put v60",
+    "matched": false
+   },
+   {
+    "t": 7.88,
+    "lag": -4.72,
+    "narration": "take bowl",
+    "matched": false
+   },
+   {
+    "t": 9.25,
+    "lag": -6.09,
+    "narration": "put bowl",
+    "matched": false
+   },
+   {
+    "t": 10.26,
+    "lag": -7.1,
+    "narration": "take plate",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 14,
+  "video_id": "P17_01",
+  "clip": "clips/14_P17_01.mp4",
+  "clip_start": 0.0,
+  "clip_len": 6.215,
+  "sound_t": 2.819,
+  "action_t": 1.61,
+  "sound_onset_hms": "00:00:02.819",
+  "action_start_hms": "00:00:01.610",
+  "sound_class": "scrub / scrape / scour / wipe",
+  "sound_description": "scrub / scrape / scour / wipe",
+  "matched_action": "take out a convenient noodles",
+  "posterior": 0.0037,
+  "null_posterior": 0.9958,
+  "candidates": [
+   {
+    "t": 0.0,
+    "lag": 2.82,
+    "narration": "open the refrigerator",
+    "matched": false
+   },
+   {
+    "t": 1.61,
+    "lag": 1.21,
+    "narration": "take out a convenient noodles",
+    "matched": true
+   },
+   {
+    "t": 9.18,
+    "lag": -6.36,
+    "narration": "open box",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 15,
+  "video_id": "P01_18",
+  "clip": "clips/15_P01_18.mp4",
+  "clip_start": 3536.09,
+  "clip_len": 12.358,
+  "sound_t": 9.858,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:59:05.948",
+  "action_start_hms": "00:58:58.590",
+  "sound_class": "metal-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "stir food",
+  "posterior": 0.0007,
+  "null_posterior": 0.9989,
+  "candidates": [
+   {
+    "t": 2.5,
+    "lag": 7.36,
+    "narration": "stir food",
+    "matched": true
+   },
+   {
+    "t": 16.78,
+    "lag": -6.92,
+    "narration": "continue stirring food",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 16,
+  "video_id": "P03_19",
+  "clip": "clips/16_P03_19.mp4",
+  "clip_start": 509.574,
+  "clip_len": 8.0,
+  "sound_t": 3.794,
+  "action_t": 4.206,
+  "sound_onset_hms": "00:08:33.368",
+  "action_start_hms": "00:08:33.780",
+  "sound_class": "plastic / glass collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "wash knife",
+  "posterior": 0.1452,
+  "null_posterior": 0.6418,
+  "candidates": [
+   {
+    "t": -2.21,
+    "lag": 6.01,
+    "narration": "wash knife",
+    "matched": false
+   },
+   {
+    "t": 0.23,
+    "lag": 3.57,
+    "narration": "wash fork",
+    "matched": false
+   },
+   {
+    "t": 2.11,
+    "lag": 1.69,
+    "narration": "put knife and fork",
+    "matched": false
+   },
+   {
+    "t": 4.21,
+    "lag": -0.41,
+    "narration": "wash knife",
+    "matched": true
+   },
+   {
+    "t": 8.16,
+    "lag": -4.36,
+    "narration": "put knife",
+    "matched": false
+   },
+   {
+    "t": 9.56,
+    "lag": -5.76,
+    "narration": "wash knife",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 17,
+  "video_id": "P06_07",
+  "clip": "clips/17_P06_07.mp4",
+  "clip_start": 97.73,
+  "clip_len": 8.241,
+  "sound_t": 5.741,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:01:43.471",
+  "action_start_hms": "00:01:40.230",
+  "sound_class": "scrub / scrape / scour / wipe",
+  "sound_description": "scrub / scrape / scour / wipe",
+  "matched_action": "pick up dough flour",
+  "posterior": 0.0034,
+  "null_posterior": 0.9947,
+  "candidates": [
+   {
+    "t": -1.18,
+    "lag": 6.92,
+    "narration": "take flour",
+    "matched": false
+   },
+   {
+    "t": 0.6,
+    "lag": 5.14,
+    "narration": "put flour on counter",
+    "matched": false
+   },
+   {
+    "t": 0.95,
+    "lag": 4.79,
+    "narration": "spread flour on counter",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 3.24,
+    "narration": "pick up dough flour",
+    "matched": true
+   },
+   {
+    "t": 8.11,
+    "lag": -2.37,
+    "narration": "squeeze dough",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 18,
+  "video_id": "P04_101",
+  "clip": "clips/18_P04_101.mp4",
+  "clip_start": 281.668,
+  "clip_len": 8.0,
+  "sound_t": 3.668,
+  "action_t": 4.332,
+  "sound_onset_hms": "00:04:45.336",
+  "action_start_hms": "00:04:46.000",
+  "sound_class": "metal-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "put down kettle",
+  "posterior": 0.0961,
+  "null_posterior": 0.8898,
+  "candidates": [
+   {
+    "t": -2.65,
+    "lag": 6.32,
+    "narration": "pick up kettle",
+    "matched": false
+   },
+   {
+    "t": -1.25,
+    "lag": 4.92,
+    "narration": "open kettle",
+    "matched": false
+   },
+   {
+    "t": -0.72,
+    "lag": 4.39,
+    "narration": "turn on tap",
+    "matched": false
+   },
+   {
+    "t": 0.63,
+    "lag": 3.04,
+    "narration": "put water in kettle",
+    "matched": false
+   },
+   {
+    "t": 1.22,
+    "lag": 2.45,
+    "narration": "turn off tap",
+    "matched": false
+   },
+   {
+    "t": 3.37,
+    "lag": 0.3,
+    "narration": "close kettle lid",
+    "matched": false
+   },
+   {
+    "t": 4.33,
+    "lag": -0.66,
+    "narration": "put down kettle",
+    "matched": true
+   },
+   {
+    "t": 5.53,
+    "lag": -1.86,
+    "narration": "turn on kettle",
+    "matched": false
+   },
+   {
+    "t": 6.87,
+    "lag": -3.2,
+    "narration": "touch fridge",
+    "matched": false
+   },
+   {
+    "t": 9.09,
+    "lag": -5.42,
+    "narration": "pick up yoghurt",
+    "matched": false
+   },
+   {
+    "t": 10.38,
+    "lag": -6.71,
+    "narration": "open fridge",
+    "matched": false
+   },
+   {
+    "t": 11.13,
+    "lag": -7.46,
+    "narration": "put yoghurt in fridge",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 19,
+  "video_id": "P04_06",
+  "clip": "clips/19_P04_06.mp4",
+  "clip_start": 133.897,
+  "clip_len": 8.0,
+  "sound_t": 5.177,
+  "action_t": 2.823,
+  "sound_onset_hms": "00:02:19.074",
+  "action_start_hms": "00:02:16.720",
+  "sound_class": "beep",
+  "sound_description": "beep",
+  "matched_action": "turn on hob",
+  "posterior": 0.8168,
+  "null_posterior": 0.1634,
+  "candidates": [
+   {
+    "t": -2.5,
+    "lag": 7.67,
+    "narration": "open cupboard",
+    "matched": false
+   },
+   {
+    "t": -0.62,
+    "lag": 5.79,
+    "narration": "pick up pan",
+    "matched": false
+   },
+   {
+    "t": 1.58,
+    "lag": 3.59,
+    "narration": "put down pan",
+    "matched": false
+   },
+   {
+    "t": 2.82,
+    "lag": 2.35,
+    "narration": "turn on hob",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 20,
+  "video_id": "P01_105",
+  "clip": "clips/20_P01_105.mp4",
+  "clip_start": 845.32,
+  "clip_len": 8.036,
+  "sound_t": 5.536,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:14:10.856",
+  "action_start_hms": "00:14:07.820",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "cut pak choi",
+  "posterior": 0.8924,
+  "null_posterior": 0.1044,
+  "candidates": [
+   {
+    "t": 0.98,
+    "lag": 4.56,
+    "narration": "pick up pak choi leaf",
+    "matched": false
+   },
+   {
+    "t": 1.6,
+    "lag": 3.94,
+    "narration": "move pak choi",
+    "matched": false
+   },
+   {
+    "t": 1.9,
+    "lag": 3.64,
+    "narration": "put down pak choi leaf",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 3.04,
+    "narration": "cut pak choi",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 21,
+  "video_id": "P23_02",
+  "clip": "clips/21_P23_02.mp4",
+  "clip_start": 95.676,
+  "clip_len": 8.0,
+  "sound_t": 4.686,
+  "action_t": 3.314,
+  "sound_onset_hms": "00:01:40.362",
+  "action_start_hms": "00:01:38.990",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "make it small pieces",
+  "posterior": 0.8887,
+  "null_posterior": 0.1053,
+  "candidates": [
+   {
+    "t": -3.08,
+    "lag": 7.76,
+    "narration": "close the cap",
+    "matched": false
+   },
+   {
+    "t": -2.27,
+    "lag": 6.95,
+    "narration": "taking the plate",
+    "matched": false
+   },
+   {
+    "t": 1.8,
+    "lag": 2.88,
+    "narration": "take the onion piece",
+    "matched": false
+   },
+   {
+    "t": 3.31,
+    "lag": 1.37,
+    "narration": "make it small pieces",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 22,
+  "video_id": "P06_101",
+  "clip": "clips/22_P06_101.mp4",
+  "clip_start": 455.65,
+  "clip_len": 9.488,
+  "sound_t": 6.988,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:07:42.638",
+  "action_start_hms": "00:07:38.150",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "chop chillies and garlic",
+  "posterior": 0.9175,
+  "null_posterior": 0.079,
+  "candidates": [
+   {
+    "t": 2.15,
+    "lag": 4.84,
+    "narration": "pick up knife",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 4.49,
+    "narration": "chop chillies and garlic",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 23,
+  "video_id": "P28_103",
+  "clip": "clips/23_P28_103.mp4",
+  "clip_start": 1139.04,
+  "clip_len": 10.9,
+  "sound_t": 2.5,
+  "action_t": 8.4,
+  "sound_onset_hms": "00:19:01.540",
+  "action_start_hms": "00:19:07.440",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "chop garlic",
+  "posterior": 0.9064,
+  "null_posterior": 0.0936,
+  "candidates": [
+   {
+    "t": 8.4,
+    "lag": -5.9,
+    "narration": "chop garlic",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 24,
+  "video_id": "P01_17",
+  "clip": "clips/24_P01_17.mp4",
+  "clip_start": 672.178,
+  "clip_len": 8.0,
+  "sound_t": 3.247,
+  "action_t": 4.752,
+  "sound_onset_hms": "00:11:15.425",
+  "action_start_hms": "00:11:16.930",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "continue cutting olives",
+  "posterior": 0.9187,
+  "null_posterior": 0.0813,
+  "candidates": [
+   {
+    "t": 4.75,
+    "lag": -1.5,
+    "narration": "continue cutting olives",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 25,
+  "video_id": "P28_103",
+  "clip": "clips/25_P28_103.mp4",
+  "clip_start": 656.38,
+  "clip_len": 8.0,
+  "sound_t": 3.801,
+  "action_t": 4.2,
+  "sound_onset_hms": "00:11:00.181",
+  "action_start_hms": "00:11:00.580",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "cut potato",
+  "posterior": 0.651,
+  "null_posterior": 0.131,
+  "candidates": [
+   {
+    "t": 4.2,
+    "lag": -0.4,
+    "narration": "cut potato",
+    "matched": true
+   },
+   {
+    "t": 9.21,
+    "lag": -5.41,
+    "narration": "put potato in plate",
+    "matched": false
+   },
+   {
+    "t": 11.69,
+    "lag": -7.89,
+    "narration": "cut potato",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 26,
+  "video_id": "P04_06",
+  "clip": "clips/26_P04_06.mp4",
+  "clip_start": 134.22,
+  "clip_len": 11.237,
+  "sound_t": 8.737,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:02:22.957",
+  "action_start_hms": "00:02:16.720",
+  "sound_class": "beep",
+  "sound_description": "beep",
+  "matched_action": "turn on hob",
+  "posterior": 0.6506,
+  "null_posterior": 0.3344,
+  "candidates": [
+   {
+    "t": 1.26,
+    "lag": 7.48,
+    "narration": "put down pan",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 6.24,
+    "narration": "turn on hob",
+    "matched": true
+   },
+   {
+    "t": 13.79,
+    "lag": -5.05,
+    "narration": "roll bread",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 27,
+  "video_id": "P08_05",
+  "clip": "clips/27_P08_05.mp4",
+  "clip_start": 1048.593,
+  "clip_len": 8.0,
+  "sound_t": 2.513,
+  "action_t": 5.487,
+  "sound_onset_hms": "00:17:31.106",
+  "action_start_hms": "00:17:34.080",
+  "sound_class": "cut / chop",
+  "sound_description": "clang / clatter",
+  "matched_action": "chop carrot edges",
+  "posterior": 0.5527,
+  "null_posterior": 0.1336,
+  "candidates": [
+   {
+    "t": -5.06,
+    "lag": 7.58,
+    "narration": "finish peeling carrot",
+    "matched": false
+   },
+   {
+    "t": 5.49,
+    "lag": -2.97,
+    "narration": "chop carrot edges",
+    "matched": true
+   },
+   {
+    "t": 10.51,
+    "lag": -7.99,
+    "narration": "cut carrots in chunks",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 28,
+  "video_id": "P37_102",
+  "clip": "clips/28_P37_102.mp4",
+  "clip_start": 430.544,
+  "clip_len": 10.336,
+  "sound_t": 2.5,
+  "action_t": 7.836,
+  "sound_onset_hms": "00:07:13.044",
+  "action_start_hms": "00:07:18.380",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "cut carrots into sticks",
+  "posterior": 0.4756,
+  "null_posterior": 0.5199,
+  "candidates": [
+   {
+    "t": 4.82,
+    "lag": -2.32,
+    "narration": "take carrots",
+    "matched": false
+   },
+   {
+    "t": 5.55,
+    "lag": -3.05,
+    "narration": "put carrots in plate",
+    "matched": false
+   },
+   {
+    "t": 7.84,
+    "lag": -5.34,
+    "narration": "cut carrots into sticks",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 29,
+  "video_id": "P22_109",
+  "clip": "clips/29_P22_109.mp4",
+  "clip_start": 1992.09,
+  "clip_len": 10.454,
+  "sound_t": 7.954,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:33:20.044",
+  "action_start_hms": "00:33:14.590",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "remove garbage",
+  "posterior": 0.5954,
+  "null_posterior": 0.3911,
+  "candidates": [
+   {
+    "t": 2.5,
+    "lag": 5.45,
+    "narration": "remove garbage",
+    "matched": true
+   },
+   {
+    "t": 4.8,
+    "lag": 3.15,
+    "narration": "wash sink",
+    "matched": false
+   },
+   {
+    "t": 7.75,
+    "lag": 0.2,
+    "narration": "put down cloth",
+    "matched": false
+   },
+   {
+    "t": 8.62,
+    "lag": -0.67,
+    "narration": "open cupboard",
+    "matched": false
+   },
+   {
+    "t": 9.28,
+    "lag": -1.33,
+    "narration": "open bin",
+    "matched": false
+   },
+   {
+    "t": 9.98,
+    "lag": -2.03,
+    "narration": "throw rubbish",
+    "matched": false
+   },
+   {
+    "t": 10.33,
+    "lag": -2.38,
+    "narration": "close cupboard",
+    "matched": false
+   },
+   {
+    "t": 11.5,
+    "lag": -3.55,
+    "narration": "put down cloth",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 30,
+  "video_id": "P06_09",
+  "clip": "clips/30_P06_09.mp4",
+  "clip_start": 389.432,
+  "clip_len": 8.378,
+  "sound_t": 2.5,
+  "action_t": 5.878,
+  "sound_onset_hms": "00:06:31.932",
+  "action_start_hms": "00:06:35.310",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "scrape pepper into pan",
+  "posterior": 0.0012,
+  "null_posterior": 0.9988,
+  "candidates": [
+   {
+    "t": 5.88,
+    "lag": -3.38,
+    "narration": "scrape pepper into pan",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 31,
+  "video_id": "P13_05",
+  "clip": "clips/31_P13_05.mp4",
+  "clip_start": 69.848,
+  "clip_len": 8.0,
+  "sound_t": 3.388,
+  "action_t": 4.612,
+  "sound_onset_hms": "00:01:13.236",
+  "action_start_hms": "00:01:14.460",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "pick up mug",
+  "posterior": 0.0103,
+  "null_posterior": 0.9867,
+  "candidates": [
+   {
+    "t": 4.61,
+    "lag": -1.22,
+    "narration": "pick up mug",
+    "matched": true
+   },
+   {
+    "t": 9.42,
+    "lag": -6.03,
+    "narration": "place mug in microwave",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 32,
+  "video_id": "P15_09",
+  "clip": "clips/32_P15_09.mp4",
+  "clip_start": 149.358,
+  "clip_len": 8.0,
+  "sound_t": 2.529,
+  "action_t": 5.471,
+  "sound_onset_hms": "00:02:31.887",
+  "action_start_hms": "00:02:34.830",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "turn on stove",
+  "posterior": 0.0133,
+  "null_posterior": 0.9867,
+  "candidates": [
+   {
+    "t": 5.47,
+    "lag": -2.94,
+    "narration": "turn on stove",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 33,
+  "video_id": "P04_04",
+  "clip": "clips/33_P04_04.mp4",
+  "clip_start": 361.867,
+  "clip_len": 8.0,
+  "sound_t": 3.747,
+  "action_t": 4.253,
+  "sound_onset_hms": "00:06:05.614",
+  "action_start_hms": "00:06:06.120",
+  "sound_class": "metal / wood collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "chop end off potato",
+  "posterior": 0.079,
+  "null_posterior": 0.8911,
+  "candidates": [
+   {
+    "t": -0.2,
+    "lag": 3.94,
+    "narration": "pick up potato",
+    "matched": false
+   },
+   {
+    "t": 4.25,
+    "lag": -0.51,
+    "narration": "chop end off potato",
+    "matched": true
+   },
+   {
+    "t": 7.44,
+    "lag": -3.7,
+    "narration": "peel potato",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 34,
+  "video_id": "P22_15",
+  "clip": "clips/34_P22_15.mp4",
+  "clip_start": 21.674,
+  "clip_len": 8.836,
+  "sound_t": 2.5,
+  "action_t": 6.336,
+  "sound_onset_hms": "00:00:24.174",
+  "action_start_hms": "00:00:28.010",
+  "sound_class": "cut / chop",
+  "sound_description": "cut / chop",
+  "matched_action": "remove coffee",
+  "posterior": 0.0545,
+  "null_posterior": 0.8873,
+  "candidates": [
+   {
+    "t": -3.09,
+    "lag": 5.59,
+    "narration": "unscrew moka",
+    "matched": false
+   },
+   {
+    "t": -1.69,
+    "lag": 4.19,
+    "narration": "open moka",
+    "matched": false
+   },
+   {
+    "t": 0.93,
+    "lag": 1.57,
+    "narration": "turn off tap",
+    "matched": false
+   },
+   {
+    "t": 1.47,
+    "lag": 1.03,
+    "narration": "open moka",
+    "matched": false
+   },
+   {
+    "t": 4.44,
+    "lag": -1.94,
+    "narration": "put down moka",
+    "matched": false
+   },
+   {
+    "t": 5.5,
+    "lag": -3.0,
+    "narration": "remove filter",
+    "matched": false
+   },
+   {
+    "t": 6.34,
+    "lag": -3.84,
+    "narration": "remove coffee",
+    "matched": true
+   },
+   {
+    "t": 9.69,
+    "lag": -7.19,
+    "narration": "set down filter",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 35,
+  "video_id": "P01_12",
+  "clip": "clips/35_P01_12.mp4",
+  "clip_start": 1.798,
+  "clip_len": 8.0,
+  "sound_t": 3.009,
+  "action_t": 4.992,
+  "sound_onset_hms": "00:00:04.807",
+  "action_start_hms": "00:00:06.790",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "take cutlery",
+  "posterior": 0.7331,
+  "null_posterior": 0.205,
+  "candidates": [
+   {
+    "t": 4.99,
+    "lag": -1.98,
+    "narration": "take cutlery",
+    "matched": true
+   },
+   {
+    "t": 10.0,
+    "lag": -6.99,
+    "narration": "open drawer",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 36,
+  "video_id": "P28_111",
+  "clip": "clips/36_P28_111.mp4",
+  "clip_start": 669.208,
+  "clip_len": 8.0,
+  "sound_t": 2.948,
+  "action_t": 5.052,
+  "sound_onset_hms": "00:11:12.156",
+  "action_start_hms": "00:11:14.260",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open honey package",
+  "posterior": 0.8782,
+  "null_posterior": 0.1069,
+  "candidates": [
+   {
+    "t": -4.3,
+    "lag": 7.25,
+    "narration": "put almond drink in fridge",
+    "matched": false
+   },
+   {
+    "t": 0.41,
+    "lag": 2.54,
+    "narration": "close fridge",
+    "matched": false
+   },
+   {
+    "t": 5.05,
+    "lag": -2.1,
+    "narration": "open honey package",
+    "matched": true
+   },
+   {
+    "t": 9.73,
+    "lag": -6.78,
+    "narration": "put cap",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 37,
+  "video_id": "P31_08",
+  "clip": "clips/37_P31_08.mp4",
+  "clip_start": 288.058,
+  "clip_len": 8.0,
+  "sound_t": 3.488,
+  "action_t": 4.512,
+  "sound_onset_hms": "00:04:51.545",
+  "action_start_hms": "00:04:52.570",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open door",
+  "posterior": 0.7008,
+  "null_posterior": 0.2882,
+  "candidates": [
+   {
+    "t": -0.56,
+    "lag": 4.05,
+    "narration": "close door",
+    "matched": false
+   },
+   {
+    "t": 4.51,
+    "lag": -1.02,
+    "narration": "open door",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 38,
+  "video_id": "P10_04",
+  "clip": "clips/38_P10_04.mp4",
+  "clip_start": 2304.23,
+  "clip_len": 8.0,
+  "sound_t": 3.44,
+  "action_t": 4.56,
+  "sound_onset_hms": "00:38:27.670",
+  "action_start_hms": "00:38:28.790",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open the cabinet",
+  "posterior": 0.8772,
+  "null_posterior": 0.1225,
+  "candidates": [
+   {
+    "t": -1.1,
+    "lag": 4.54,
+    "narration": "searching",
+    "matched": false
+   },
+   {
+    "t": 2.44,
+    "lag": 1.0,
+    "narration": "searching",
+    "matched": false
+   },
+   {
+    "t": 4.56,
+    "lag": -1.12,
+    "narration": "open the cabinet",
+    "matched": true
+   },
+   {
+    "t": 6.67,
+    "lag": -3.23,
+    "narration": "searching for something",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 39,
+  "video_id": "P01_09",
+  "clip": "clips/39_P01_09.mp4",
+  "clip_start": 2946.373,
+  "clip_len": 8.0,
+  "sound_t": 3.154,
+  "action_t": 4.847,
+  "sound_onset_hms": "00:49:09.527",
+  "action_start_hms": "00:49:11.220",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open fridge",
+  "posterior": 0.7843,
+  "null_posterior": 0.1816,
+  "candidates": [
+   {
+    "t": -3.64,
+    "lag": 6.8,
+    "narration": "put down bottle",
+    "matched": false
+   },
+   {
+    "t": -0.23,
+    "lag": 3.39,
+    "narration": "take bowls",
+    "matched": false
+   },
+   {
+    "t": 4.85,
+    "lag": -1.69,
+    "narration": "open fridge",
+    "matched": true
+   },
+   {
+    "t": 9.08,
+    "lag": -5.92,
+    "narration": "put bowl into fridge",
+    "matched": false
+   },
+   {
+    "t": 10.38,
+    "lag": -7.22,
+    "narration": "put bowl into fridge",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 40,
+  "video_id": "P35_105",
+  "clip": "clips/40_P35_105.mp4",
+  "clip_start": 107.4,
+  "clip_len": 8.0,
+  "sound_t": 3.91,
+  "action_t": 4.09,
+  "sound_onset_hms": "00:01:51.310",
+  "action_start_hms": "00:01:51.490",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open cupboard",
+  "posterior": 0.4253,
+  "null_posterior": 0.3607,
+  "candidates": [
+   {
+    "t": -3.31,
+    "lag": 7.22,
+    "narration": "close mushrooms",
+    "matched": false
+   },
+   {
+    "t": -0.41,
+    "lag": 4.32,
+    "narration": "pick up clip",
+    "matched": false
+   },
+   {
+    "t": 0.34,
+    "lag": 3.57,
+    "narration": "attach clip",
+    "matched": false
+   },
+   {
+    "t": 4.09,
+    "lag": -0.18,
+    "narration": "open cupboard",
+    "matched": true
+   },
+   {
+    "t": 5.39,
+    "lag": -1.48,
+    "narration": "put down mushrooms",
+    "matched": false
+   },
+   {
+    "t": 7.64,
+    "lag": -3.73,
+    "narration": "close cupboard",
+    "matched": false
+   },
+   {
+    "t": 9.84,
+    "lag": -5.93,
+    "narration": "pick up container",
+    "matched": false
+   },
+   {
+    "t": 11.83,
+    "lag": -7.92,
+    "narration": "turn on tap",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 41,
+  "video_id": "P26_22",
+  "clip": "clips/41_P26_22.mp4",
+  "clip_start": 46.671,
+  "clip_len": 9.519,
+  "sound_t": 2.5,
+  "action_t": 7.019,
+  "sound_onset_hms": "00:00:49.171",
+  "action_start_hms": "00:00:53.690",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open pasta bag",
+  "posterior": 0.6124,
+  "null_posterior": 0.3876,
+  "candidates": [
+   {
+    "t": 7.02,
+    "lag": -4.52,
+    "narration": "open pasta bag",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 42,
+  "video_id": "P20_04",
+  "clip": "clips/42_P20_04.mp4",
+  "clip_start": 641.19,
+  "clip_len": 9.35,
+  "sound_t": 2.5,
+  "action_t": 6.85,
+  "sound_onset_hms": "00:10:43.690",
+  "action_start_hms": "00:10:48.040",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "pick up pepper",
+  "posterior": 0.3289,
+  "null_posterior": 0.6065,
+  "candidates": [
+   {
+    "t": 0.7,
+    "lag": 1.8,
+    "narration": "close sauce jar",
+    "matched": false
+   },
+   {
+    "t": 2.59,
+    "lag": -0.09,
+    "narration": "move salt jar",
+    "matched": false
+   },
+   {
+    "t": 6.85,
+    "lag": -4.35,
+    "narration": "pick up pepper",
+    "matched": true
+   },
+   {
+    "t": 8.79,
+    "lag": -6.29,
+    "narration": "grind pepper into bowl",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 43,
+  "video_id": "P28_01",
+  "clip": "clips/43_P28_01.mp4",
+  "clip_start": 128.756,
+  "clip_len": 8.0,
+  "sound_t": 3.867,
+  "action_t": 4.133,
+  "sound_onset_hms": "00:02:12.623",
+  "action_start_hms": "00:02:12.890",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open fridge",
+  "posterior": 0.3185,
+  "null_posterior": 0.4297,
+  "candidates": [
+   {
+    "t": -3.59,
+    "lag": 7.45,
+    "narration": "open cupboard",
+    "matched": false
+   },
+   {
+    "t": -2.53,
+    "lag": 6.39,
+    "narration": "take plate",
+    "matched": false
+   },
+   {
+    "t": -1.75,
+    "lag": 5.61,
+    "narration": "take plate",
+    "matched": false
+   },
+   {
+    "t": 2.02,
+    "lag": 1.84,
+    "narration": "put down plate",
+    "matched": false
+   },
+   {
+    "t": 2.28,
+    "lag": 1.58,
+    "narration": "put down plate",
+    "matched": false
+   },
+   {
+    "t": 4.13,
+    "lag": -0.27,
+    "narration": "open fridge",
+    "matched": true
+   },
+   {
+    "t": 8.93,
+    "lag": -5.07,
+    "narration": "take food container",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 44,
+  "video_id": "P27_06",
+  "clip": "clips/44_P27_06.mp4",
+  "clip_start": 94.81,
+  "clip_len": 10.106,
+  "sound_t": 7.606,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:01:42.416",
+  "action_start_hms": "00:01:37.310",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "put down pan",
+  "posterior": 0.3173,
+  "null_posterior": 0.6827,
+  "candidates": [
+   {
+    "t": 2.5,
+    "lag": 5.11,
+    "narration": "put down pan",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 45,
+  "video_id": "P04_112",
+  "clip": "clips/45_P04_112.mp4",
+  "clip_start": 389.916,
+  "clip_len": 9.094,
+  "sound_t": 2.5,
+  "action_t": 6.594,
+  "sound_onset_hms": "00:06:32.416",
+  "action_start_hms": "00:06:36.510",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "pick up tomato puree",
+  "posterior": 0.1349,
+  "null_posterior": 0.5668,
+  "candidates": [
+   {
+    "t": -4.25,
+    "lag": 6.75,
+    "narration": "pick up cheese",
+    "matched": false
+   },
+   {
+    "t": -1.45,
+    "lag": 3.95,
+    "narration": "put down cheese",
+    "matched": false
+   },
+   {
+    "t": -0.1,
+    "lag": 2.6,
+    "narration": "pick up egg carton",
+    "matched": false
+   },
+   {
+    "t": 4.98,
+    "lag": -2.48,
+    "narration": "put down egg carton",
+    "matched": false
+   },
+   {
+    "t": 6.59,
+    "lag": -4.09,
+    "narration": "pick up tomato puree",
+    "matched": true
+   },
+   {
+    "t": 8.62,
+    "lag": -6.12,
+    "narration": "put down tomato puree",
+    "matched": false
+   },
+   {
+    "t": 9.98,
+    "lag": -7.48,
+    "narration": "pick up mayonnaise",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 46,
+  "video_id": "P28_111",
+  "clip": "clips/46_P28_111.mp4",
+  "clip_start": 735.17,
+  "clip_len": 9.299,
+  "sound_t": 6.799,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:12:21.969",
+  "action_start_hms": "00:12:17.670",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "take sponge",
+  "posterior": 0.1227,
+  "null_posterior": 0.7585,
+  "candidates": [
+   {
+    "t": -0.87,
+    "lag": 7.67,
+    "narration": "take bowl",
+    "matched": false
+   },
+   {
+    "t": 0.96,
+    "lag": 5.84,
+    "narration": "put bowl",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 4.3,
+    "narration": "take sponge",
+    "matched": true
+   },
+   {
+    "t": 6.0,
+    "lag": 0.8,
+    "narration": "wipe counter",
+    "matched": false
+   },
+   {
+    "t": 14.62,
+    "lag": -7.82,
+    "narration": "wipe counter",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 47,
+  "video_id": "P28_101",
+  "clip": "clips/47_P28_101.mp4",
+  "clip_start": 46.466,
+  "clip_len": 9.644,
+  "sound_t": 2.5,
+  "action_t": 7.144,
+  "sound_onset_hms": "00:00:48.966",
+  "action_start_hms": "00:00:53.610",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "take chopping board",
+  "posterior": 0.1766,
+  "null_posterior": 0.5348,
+  "candidates": [
+   {
+    "t": -4.57,
+    "lag": 7.07,
+    "narration": "open cupboard",
+    "matched": false
+   },
+   {
+    "t": -3.89,
+    "lag": 6.39,
+    "narration": "put bread in cupboard",
+    "matched": false
+   },
+   {
+    "t": -2.73,
+    "lag": 5.23,
+    "narration": "close cupboard",
+    "matched": false
+   },
+   {
+    "t": -0.09,
+    "lag": 2.59,
+    "narration": "take plate",
+    "matched": false
+   },
+   {
+    "t": 2.12,
+    "lag": 0.38,
+    "narration": "leave plate",
+    "matched": false
+   },
+   {
+    "t": 7.14,
+    "lag": -4.64,
+    "narration": "take chopping board",
+    "matched": true
+   }
+  ]
+ },
+ {
+  "idx": 48,
+  "video_id": "P27_103",
+  "clip": "clips/48_P27_103.mp4",
+  "clip_start": 1154.35,
+  "clip_len": 9.463,
+  "sound_t": 6.963,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:19:21.313",
+  "action_start_hms": "00:19:16.850",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "open cupboard",
+  "posterior": 0.2699,
+  "null_posterior": 0.5415,
+  "candidates": [
+   {
+    "t": 2.5,
+    "lag": 4.46,
+    "narration": "open cupboard",
+    "matched": true
+   },
+   {
+    "t": 3.51,
+    "lag": 3.45,
+    "narration": "pick up ring cake mould",
+    "matched": false
+   },
+   {
+    "t": 4.81,
+    "lag": 2.15,
+    "narration": "close cupboard",
+    "matched": false
+   },
+   {
+    "t": 5.82,
+    "lag": 1.14,
+    "narration": "cut butter",
+    "matched": false
+   },
+   {
+    "t": 14.64,
+    "lag": -7.68,
+    "narration": "pick up butter",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 49,
+  "video_id": "P10_03",
+  "clip": "clips/49_P10_03.mp4",
+  "clip_start": 523.74,
+  "clip_len": 11.024,
+  "sound_t": 8.524,
+  "action_t": 2.5,
+  "sound_onset_hms": "00:08:52.264",
+  "action_start_hms": "00:08:46.240",
+  "sound_class": "footstep",
+  "sound_description": "footstep",
+  "matched_action": "get a knife",
+  "posterior": 0.2559,
+  "null_posterior": 0.7291,
+  "candidates": [
+   {
+    "t": 0.76,
+    "lag": 7.76,
+    "narration": "switch off the water tap",
+    "matched": false
+   },
+   {
+    "t": 2.5,
+    "lag": 6.02,
+    "narration": "get a knife",
+    "matched": true
+   },
+   {
+    "t": 8.79,
+    "lag": -0.27,
+    "narration": "wash the knife",
+    "matched": false
+   },
+   {
+    "t": 11.23,
+    "lag": -2.71,
+    "narration": "use the brush to brush the knife",
+    "matched": false
+   },
+   {
+    "t": 16.08,
+    "lag": -7.56,
+    "narration": "switch off the water tap",
+    "matched": false
+   }
+  ]
+ },
+ {
+  "idx": 50,
+  "video_id": "P01_18",
+  "clip": "clips/50_P01_18.mp4",
+  "clip_start": 2858.66,
+  "clip_len": 8.55,
+  "sound_t": 2.5,
+  "action_t": 6.05,
+  "sound_onset_hms": "00:47:41.160",
+  "action_start_hms": "00:47:44.710",
+  "sound_class": "wood-only collision",
+  "sound_description": "clang / clatter",
+  "matched_action": "continue stirring food",
+  "posterior": 0.0178,
+  "null_posterior": 0.9822,
+  "candidates": [
+   {
+    "t": 6.05,
+    "lag": -3.55,
+    "narration": "continue stirring food",
+    "matched": true
+   }
+  ]
+ }
+]

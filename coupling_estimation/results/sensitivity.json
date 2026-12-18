@@ -1,0 +1,125 @@
+{
+ "M4": {
+  "ll": 0.24733306010069553,
+  "spearman_median": 0.9659134825072334,
+  "macro_agree": 0.9545454545454546,
+  "n_big": 22,
+  "pi_corr": 0.9978704202766798,
+  "macro_counts": {
+   "impact": 37,
+   "delayed": 6,
+   "anticipatory": 1
+  },
+  "delayed": [
+   "beep",
+   "cut / chop",
+   "metal / wood collision",
+   "paper-only collision",
+   "plastic / paper collision",
+   "pour"
+  ],
+  "antic": [
+   "footstep"
+  ]
+ },
+ "timing_only": {
+  "ll": 0.05022372848341247,
+  "sound_level_null": 0.5664933421997818,
+  "spearman_median": 0.6529112492933861,
+  "macro_agree": 0.7727272727272727,
+  "medians": {
+   "scrub / scrape / scour / wipe": 0.76,
+   "metal-only collision": 0.09,
+   "cut / chop": 2.5,
+   "open / close": 0.07,
+   "rustle": 0.41,
+   "water": 0.55,
+   "plastic-only collision": 0.29,
+   "footstep": -1.55
+  }
+ },
+ "thr_delay_0.5": [
+  "beep",
+  "ceramic / wood collision",
+  "click",
+  "cloth-only collision",
+  "cut / chop",
+  "drink / eat",
+  "glass-only collision",
+  "metal / cloth collision",
+  "metal / marble collision",
+  "metal / paper collision",
+  "metal / wood collision",
+  "paper-only collision",
+  "plastic / ceramic collision",
+  "plastic / paper collision",
+  "pour",
+  "rustle",
+  "spray",
+  "stir / mix / whisk",
+  "water",
+  "zip"
+ ],
+ "thr_delay_1.0": [
+  "beep",
+  "cut / chop",
+  "metal / wood collision",
+  "paper-only collision",
+  "plastic / paper collision"
+ ],
+ "thr_delay_1.5": [
+  "cut / chop",
+  "metal / wood collision",
+  "paper-only collision"
+ ],
+ "n300": {
+  "anticipatory": {
+   "n_classes": 1,
+   "median_range": [
+    -1.465,
+    -1.465
+   ],
+   "pi_range": [
+    0.471,
+    0.471
+   ],
+   "median_wmean": -1.465,
+   "pi_wmean": 0.4709999999999999
+  },
+  "delayed": {
+   "n_classes": 4,
+   "median_range": [
+    1.025,
+    2.175
+   ],
+   "pi_range": [
+    0.4351,
+    0.6836
+   ],
+   "median_wmean": 1.9634341422190027,
+   "pi_wmean": 0.4946543522878184
+  },
+  "impact": {
+   "n_classes": 17,
+   "median_range": [
+    0.035,
+    0.855
+   ],
+   "pi_range": [
+    0.3019,
+    0.9
+   ],
+   "median_wmean": 0.4353269731687173,
+   "pi_wmean": 0.6892227335295738
+  },
+  "all": {
+   "n_classes": 22,
+   "pi_min": 0.3019,
+   "pi_max": 0.9,
+   "pi_median": 0.62205,
+   "q10_med": -0.76,
+   "q90_med": 2.9
+  }
+ },
+ "sound_share_covered_by_n300": 0.9682624261093997
+}

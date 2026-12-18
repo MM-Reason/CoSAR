@@ -1,0 +1,17 @@
+base: ../../base.yaml
+backbone:
+  name: minicpmo45
+  ckpt: MiniCPM-o-4_5
+  lora_r: 16
+  lora_alpha: 32
+  frame_wh:
+  - 576
+  - 324
+cpa:
+  n_layers: 4
+  n_heads: 4
+  head_index_file: artifacts/heads/minicpmo45.json
+train_data:
+  cigt_root: artifacts/cigt/khat_c1
+controller:
+  lam: 0.01
